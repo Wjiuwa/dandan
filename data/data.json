@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:41:36.574364+00:00",
+  "last_updated": "2026-12-03T14:04:30.629943+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -8,13 +8,9 @@
     "valuation_usd_billion": 49
   },
   "fx": {
-    "usd_ngn": 1366.701409,
+    "usd_ngn": 1361.678136,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-22T10:48:11.390117+00:00",
-        "rate": 1334.416429
-      },
       {
         "t": "2026-10-22T16:14:08.898423+00:00",
         "rate": 1334.416429
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-02T09:41:36.574364+00:00",
         "rate": 1366.701409
+      },
+      {
+        "t": "2026-12-03T14:04:30.629943+00:00",
+        "rate": 1361.678136
       }
     ]
   },
@@ -528,48 +528,48 @@
     ],
     "freight_margins": [
       {
-        "title": "Dangote at Full Throttle as Nigeria Becomes a Net Fuel Exporter - Crude Oil Prices Today | OilPrice.com",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQW01N0FEcTBmVDhMM0hUMko3QUZ0ZFh2WERuTGFoOUFnR0FhUWZiNzA5N1hjLXl0dkl5QVV5czU4TWJRVFlzR1QyelQ5enJSSXJmNm5neDQ3d1EyRG8wcUpWSW8yMnpNc25TRDAzRHIxTVBGSk9IQXRpMVB0dU9pVC1FZ1dKUVp3LU9JM2oxY1VPUHhyX1Z6UUxrMDI0UkRxbFRtMDRDVXZ3UdIBrwFBVV95cUxQMFRNQ2VaS1RIS1pvOGI0Nm1SX2NBLVduVGZCWkhfSTlkNWtmbVpSUHlIdTk4RGJKc2Nuci0wRzU0NFpaMFptdFBZYTd1Tk15NjBMbEhYMlp5WWF4aThWdXFkWjFTcDYxVVRfZjlleG9BaHkwZndkZTE5TmJaT0Q0aGg3ZlhabUJLVEtpdkZSZ05tNUZfRW04WEV4OTNqR0tmWGI1WFhHNW1HamdOV2sw?oc=5",
-        "published": "Sat, 25 Apr 2026 07:00:00 GMT",
+        "title": "How to Calculate Dangote Oil Refinery\u2019s Valuation - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmVqQlhBWkVMTEhKeGRrRWM5UkhDU1JWRndXNlc0RXBheWp5VENNUEtHRGZxczJxU2E3ZmRrelRKNWpGaklKQ0xjMl9YNFZ2OWpESjZRcmw1bTkyczlrVnRWX2tzUFkwektnamdsTHcwMTZ1TE1FbW9lV29jUzNnb3BmOVhLUmxQdm9VdA?oc=5",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "source": "Dabafinance"
+      },
+      {
+        "title": "Dangote Refinery $4.43bn Crude Import Signals Failure Of Naira-Crude Initiative \u2013 Expert - LEADERSHIP Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMV81a0Q5MWJTdU5JU1dYcllBS3EtY3g4V0RMUkliWFFfcVI1aVZlT2plcTlMVG9VQmpxU0FHcXRJajhkQ2FzVXBPRFRMQkdXSzZ5cF9NMnRCTzJoTFVvQUxvQzliYy1XaU83ME9GNE8tcmhtcVhYajJ0dHhYOFF0dTNraGV4Nk9HakV6MWFKR2lmRHV2REhoM1I2WER1dTJ3cjd5SkxhblNRUUFB?oc=5",
+        "published": "Fri, 17 Jul 2026 09:48:45 GMT",
+        "source": "LEADERSHIP Newspapers"
+      },
+      {
+        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
+        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
+        "source": "Stillwater Associates"
+      },
+      {
+        "title": "Fuel Oil Becomes Asia's Next Cost Shock - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanFVcGU2U2VGclJsa2VSUTlKUFJFalpNTy11QTd5a0pwT1hrX3dhbHZDRVIwaTRrc2sxYTd6Rk5DR3hWOURCZXJmTU16aTBPbUFnZHlKbk5VYjVWc2FmbUFMaHFWOHlhMmRySC1nX1hINS03MEhQZWsxeEFYNkpqM0JoNWkyb1FW0gGOAUFVX3lxTE0zaEoxQm5iMl9qa2RMZ0JSQlQwSVctZkVVblk2SFpTdF8yR0xoN2d2cEdmcVZqSzViMTdORGFoOVc4TjdFbk1Ec2dxempPZEt3ZUk1bmVEd1cyNGVObkx4SXlQakROUTdJZ2FVUWNQcWMtQ2p6R1VxT0wzLUZVbmNtUW8zeTVKLTRHNDFTTXc?oc=5",
+        "published": "Sat, 24 Oct 2026 07:00:00 GMT",
         "source": "Crude Oil Prices Today | OilPrice.com"
       },
       {
-        "title": "Dangote Refinery\u2019s US crude import: Nonsense or common sense? - Business News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUZfdjYwUzBXbXdxOHVYX3liU0h1VWEza2VYOWJfckQyYWZFRDdnclJZUXpfQ21mM01pV2JnTVdkek43Z2RFTUg2TUxsOEVfNXBFbXBCTWRCSENjSS15Z0tWRHVOTFRvX254Y1Btc0hQUGJUOGJwM0xERUJIRUk1U0g3bVZSR0NRaGk0Qlp3Sms5WWVEMFpoRWZ3M0h1T0U?oc=5",
-        "published": "Tue, 13 Feb 2024 08:00:00 GMT",
-        "source": "Business News Nigeria"
-      },
-      {
-        "title": "Dangote Refinery Designed For Global Markets, Not Domestic Crude \u2014 CEO - The Whistler Newspaper",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcko4ZjdsQnJWMnBLbzAtUWY3andxRDN2dGZjQXJxSVNjemhhQ3VPcF9ETFpoUmdJX3F2UTRLMk9ua0ZMSHJtQW1nVG1RM0c0ZUMybGltSHM4eWFucnhBdUU2X25TVS1qN3hfSE02eXViZkNYYlZzLWZUMEhzczF2MU5TVnotTmFvYzVNSGJjNFhtU3dIX3c?oc=5",
-        "published": "Fri, 20 Feb 2026 08:00:00 GMT",
-        "source": "The Whistler Newspaper"
-      },
-      {
-        "title": "Geopolitical developments contribute to elevated diesel prices - U.S. Energy Information Administration (EIA) (.gov)",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DU0MzMTR4YkZyNWxnV0d1MEJjN3lsWktNM191R0VwVnY1V040UU1KaEhCT3k2eXl5RWlZZ3JUZjJTV05WSUNWYS0yR2NVbkJuRVFPUFBRdFg3a3VQNFl0Z0hSVQ?oc=5",
-        "published": "Wed, 03 Dec 2025 08:00:00 GMT",
-        "source": "U.S. Energy Information Administration (EIA) (.gov)"
-      },
-      {
-        "title": "Diesel Price News: Iran Conflict & Gulf Coast Market Shift - Argus Media",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM001MGVnalZ3WWlWRjZtM19sNVFNTUdXUW9mOUY2M1NMMC1RdUF4MFRsQ0JaNVV3dWN5clpfQkNiMWJiOWgxOUw2c19RZkstMGVwNFNoQVhscEpOdjRkS3hSTW1Bb2NrenA2T2tkOGlGOExQWEhGT19vdVJVUk9Da2REaHRJb2FQZ3pMS1RicUNBVUJxQ1hSeG91eGNPMFRHYU9FLXZMM0lCOExNSEJzaTlFMF9KRFdSaF8xVFJhODRnandyRHVTcE53?oc=5",
-        "published": "Tue, 17 Mar 2026 20:23:03 GMT",
-        "source": "Argus Media"
+        "title": "Asia, Europe and US Diesel Crack Spreads Are On Fire - What does this mean for consumers and investors? - Energy News Beat",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV0pTWHFObE5MaFdBYnRrUi16cXpQeW05WThQX1FFR0pwRms3OGVZVHdtVTJvZXRYWXFEVXlDZVlyc3hrWUJUNHY4czhTNzk0VUlIQTBUeHF6SEJHVUo2UUZMdzBudzBfM2VZNmRUWWhta0x1Y29pU2Y5U0Z0dXFnRjhidmdsbHplT2xxUlN6cnBubnI0cHgtaklsRl9ib3Y5VTNkRlIyQkdwclYyVVFQU25PbmdVeElYTHU5VDJJMWJNd2V3S28zZmVPdkNqM2trNjhB?oc=5",
+        "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+        "source": "Energy News Beat"
       }
     ],
     "block_trades": [
-      {
-        "title": "Dangote Refinery Shares Hit NGX December 1: How to Check Your IPO - MSME Africa",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2xzQXlaeFNidEs0a3BsYWtTeThwdS1zdUxDZzVzSmYxV0VZeHhUSjRCNmJtNHZKS3RoRWpGR2NSS1gtdExSNUdLUm9vQzNjQUU2eWhLN1lIU1JzZUpaSklfbnRYa3NJbWRqaEZsUEhqTzFoaHNCS2xGOWl6N3pyeW5wQUFyUXhjR05JX0tPLUs1Ujg?oc=5",
-        "published": "Fri, 27 Nov 2026 05:58:13 GMT",
-        "source": "MSME Africa"
-      },
       {
         "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
         "published": "Tue, 01 Dec 2026 06:32:55 GMT",
         "source": "Businessfront"
+      },
+      {
+        "title": "Dangote Refinery Shares Hit NGX December 1: How to Check Your IPO - MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2xzQXlaeFNidEs0a3BsYWtTeThwdS1zdUxDZzVzSmYxV0VZeHhUSjRCNmJtNHZKS3RoRWpGR2NSS1gtdExSNUdLUm9vQzNjQUU2eWhLN1lIU1JzZUpaSklfbnRYa3NJbWRqaEZsUEhqTzFoaHNCS2xGOWl6N3pyeW5wQUFyUXhjR05JX0tPLUs1Ujg?oc=5",
+        "published": "Fri, 27 Nov 2026 05:58:13 GMT",
+        "source": "MSME Africa"
       },
       {
         "title": "How USD 13 million of trading in Dangote refinery shares made Aliko Dangote USD 29.4 billion richer - Techish Kenya",
@@ -578,16 +578,16 @@
         "source": "Techish Kenya"
       },
       {
-        "title": "Dangote Refinery to begin trading on NGX December 1 after massive IPO demand - Pulse Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHoxRVhTa0EwbXJjRlpPQkJxWDJZYjd1cFozcEdpQlB1bUFvaE9pMmdxd29BSEJPNFREYWh5alZaaUZac01YVE82MzRmalY1ejhfQjEzSkFJOWhNclQ2RXF3VnYwbDRrSk9oZHhaeDhjSnk3VDk1TjhFNDVNWUl1SXVqRE9ONEs4d21McFd1cw?oc=5",
-        "published": "Thu, 26 Nov 2026 05:10:34 GMT",
-        "source": "Pulse Nigeria"
-      },
-      {
         "title": "EXPLAINER: What to know about IPO as Dangote refinery prepares to list on NGX - TheCable",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWhCaHJWNUtOeVVFeF9KeHVLbEV4SzRreGVvSzMzVzJ2bnBvczlJc1B1OGMtcVNpdGdlcHoxcmFpcHhVV2lHSmlQZlNESlNlTDZHajJCSkdLbExGa0xuRzdUZ0xfbHJuNU5GVVI4NzlvcjlaaGlMR2Q0RFF3UEZNUFM2Vm9ZNFZVa1hPWGxQUEdORWo1Z0NRbW5qejZEUndLem9R?oc=5",
         "published": "Mon, 07 Sep 2026 07:00:00 GMT",
         "source": "TheCable"
+      },
+      {
+        "title": "\u200eInvesting in Scale: What Dangote Refinery IPO means for institutional portfolios - The Guardian Nigeria News",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTjRMTXFrWno0bF9vMktYb2F6Slc4ZUpYajRiV0s4X2IxUXhxUENldWNFbXczSm5ZSm1yWi1YaUtwTV9FOFdWYlpFM2lwSFplM2tpcXcySjVVYXNEdGdzRGJHWi1leXdrYUFvNUtuNUtpa2hFTmdZWXU4SFdpdklUd19URkJLTDNlaUdMVDNqVncyejNDckxGZmRtQVRtUnlBS20zVHpjbnI?oc=5",
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+        "source": "The Guardian Nigeria News"
       }
     ],
     "fx_liquidity": [
@@ -616,9 +616,9 @@
         "source": "MarketForces Africa"
       },
       {
-        "title": "Naira Rides Soft As Nigeria Records Huge FX Outflow - MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeTZIMklOWU5EZXp1V016QlpweHA0b1k4X0liR1NVZzJMZkZwMXlEYk9PTTBUMGo5LUVMQWlwODZCTkEzOHJiblB6MWJLY0Jiekp6V2ZtY2JWOWlENXRwcXFIX3lVUDVhZHBjbEhHWDM2c1M2U1VhQTE1VTlWRVl0eF9lX2M?oc=5",
-        "published": "Sun, 02 Apr 2023 07:00:00 GMT",
+        "title": "Naira Closes At N1,353 Per US Dollar In Nigerian Forex Market - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEJJSGI0OGtibkNXSW5nUmFEMmZETFNRbmdDRzNKVkhTd1AteXFHZlctYlN3MklZMzFjZkdZRWdpaHRJMlZRMXJJT2RoakYzWmw2clEyNGJycU5scVFwazlsUWZoVGE3YmRyRUxHN2paSktwSEpTaHdEZGY2aWlzdTV5MHZkS2RiMzV4T0NJbEw?oc=5",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
         "source": "MarketForces Africa"
       }
     ]
