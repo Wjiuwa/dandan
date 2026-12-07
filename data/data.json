@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T05:01:51.547514+00:00",
+  "last_updated": "2026-12-07T17:48:55.188359+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1363.642088,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-24T19:57:02.045983+00:00",
-        "rate": 1329.799836
-      },
       {
         "t": "2026-10-25T02:10:02.636871+00:00",
         "rate": 1325.718117
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-07T05:01:51.547514+00:00",
         "rate": 1363.642088
+      },
+      {
+        "t": "2026-12-07T17:48:55.188359+00:00",
+        "rate": 1363.642088
       }
     ]
   },
@@ -566,12 +566,6 @@
         "source": "Businessfront"
       },
       {
-        "title": "How USD 13 million of trading in Dangote refinery shares made Aliko Dangote USD 29.4 billion richer - Techish Kenya",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkZGY1ZzWWtmTml3TU1seEpLNHBoVU1TVHdxSFBNdVhtYjJHalMwSlBLblFYYkdmZGhtQzNoMWtia3JlWHFKQUh3R1dUamd1VlRQa1Y3NnVSZjNfQlo2RHdpRVlVN1JmWlNWTFNnaTdoWFN2bGJxRUlRazlqeGlfZTFabDJFb1Q2b3ZpOFAyeW9BLWlUV2tDQzhRYlJWT1ZTUTkydDVRRmFmSHpmMERBMUdDcHowSmc3NFN1Z3pXOEJGLVdMUHVRd1M4SW0?oc=5",
-        "published": "Tue, 01 Dec 2026 21:51:38 GMT",
-        "source": "Techish Kenya"
-      },
-      {
         "title": "Dangote Refinery to begin trading on NGX December 1 after massive IPO demand - Pulse Nigeria",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHoxRVhTa0EwbXJjRlpPQkJxWDJZYjd1cFozcEdpQlB1bUFvaE9pMmdxd29BSEJPNFREYWh5alZaaUZac01YVE82MzRmalY1ejhfQjEzSkFJOWhNclQ2RXF3VnYwbDRrSk9oZHhaeDhjSnk3VDk1TjhFNDVNWUl1SXVqRE9ONEs4d21McFd1cw?oc=5",
         "published": "Thu, 26 Nov 2026 05:10:34 GMT",
@@ -588,13 +582,19 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMnlKbklZNnNDOFBBcVRZaWpfVmZNUHFhTkZ0UlhBd2hKTjhXRll2TUx3RzBmLTREa3BJd0hxWEdRamJBRnVFeDBUQmluOGlvM29XWGdWcFh2TTdyay1Jd2dpdmJfbTVNeXdQZ1RrWGdKTzZRTl83d1ktWm11QU05dlNfTl9wUUctY3pkak9HU2x1N29sQWx4SHJ3?oc=5",
         "published": "Mon, 16 Nov 2026 08:00:00 GMT",
         "source": "MSME Africa"
+      },
+      {
+        "title": "How USD 13 million of trading in Dangote refinery shares made Aliko Dangote USD 29.4 billion richer - Techish Kenya",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkZGY1ZzWWtmTml3TU1seEpLNHBoVU1TVHdxSFBNdVhtYjJHalMwSlBLblFYYkdmZGhtQzNoMWtia3JlWHFKQUh3R1dUamd1VlRQa1Y3NnVSZjNfQlo2RHdpRVlVN1JmWlNWTFNnaTdoWFN2bGJxRUlRazlqeGlfZTFabDJFb1Q2b3ZpOFAyeW9BLWlUV2tDQzhRYlJWT1ZTUTkydDVRRmFmSHpmMERBMUdDcHowSmc3NFN1Z3pXOEJGLVdMUHVRd1M4SW0?oc=5",
+        "published": "Tue, 01 Dec 2026 21:51:38 GMT",
+        "source": "Techish Kenya"
       }
     ],
     "fx_liquidity": [
       {
-        "title": "Naira Drops Sharply Amidst Successive FX Reserves Outflow - MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVgtUzlaLXBLUy1xakktWVU4aDJTWEM2VUVzRjJSZDVGdi0xeFRhX1dUMm9KS1JyemNPMkFPUUJLZ1hUQ0NpaVpIWHRzYzJVTGpGYUptNTZ3Q2RmazNHczVOYU9kVk45Q0tzZWVBU0ppdmVzOW5qNEZCa2FZY0NLbkswdGlKX2stdDljVQ?oc=5",
-        "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
+        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
         "source": "MarketForces Africa"
       },
       {
@@ -610,16 +610,16 @@
         "source": "The Whistler Newspaper"
       },
       {
+        "title": "Naira Drops Sharply Amidst Successive FX Reserves Outflow - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOVgtUzlaLXBLUy1xakktWVU4aDJTWEM2VUVzRjJSZDVGdi0xeFRhX1dUMm9KS1JyemNPMkFPUUJLZ1hUQ0NpaVpIWHRzYzJVTGpGYUptNTZ3Q2RmazNHczVOYU9kVk45Q0tzZWVBU0ppdmVzOW5qNEZCa2FZY0NLbkswdGlKX2stdDljVQ?oc=5",
+        "published": "Mon, 23 Mar 2026 07:00:00 GMT",
+        "source": "MarketForces Africa"
+      },
+      {
         "title": "Who Will Save the Naira? - PressReader",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GOVAxUlpDT054Sk8xcTZvZElINzBEb25LeUU4WlpraEczT0hBMTFTZmFMNkFlT29feW41dGlyc0tjdGdvWFdCTGVHclNUSHFOLU5vWlgwdnZOeGludWFHWUFYTXFWSEFOSlVSTFk3b0Nsdi1oUXJj?oc=5",
         "published": "Wed, 04 Feb 2015 08:00:00 GMT",
         "source": "PressReader"
-      },
-      {
-        "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnR1aWZjRmNUSVRqendQX2pDOUJYdm1KbXZoMWUtWVlsX1hzSVJQRnY4ckx0eF9CQXNUcVNMbjRZWmkzS0poLWtMZ012eEkwaC1mdENEMzFDNjhPdWhTRHM5TVViaDREendCVkgzWWZOWnFHZ3FjblBTLWVDaUhRbjhGbmRXanFsMXJTVW1BV3ZwYk0?oc=5",
-        "published": "Tue, 24 Feb 2026 08:00:00 GMT",
-        "source": "PM News Nigeria"
       }
     ]
   }
