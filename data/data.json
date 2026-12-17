@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:01:47.111728+00:00",
+  "last_updated": "2026-12-17T21:36:31.347992+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1384.669597,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-29T03:20:49.201464+00:00",
-        "rate": 1346.236888
-      },
       {
         "t": "2026-10-29T11:55:58.183751+00:00",
         "rate": 1346.236888
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-17T12:01:47.111728+00:00",
         "rate": 1384.669597
+      },
+      {
+        "t": "2026-12-17T21:36:31.347992+00:00",
+        "rate": 1384.669597
       }
     ]
   },
@@ -508,10 +508,10 @@
         "source": "Investors King"
       },
       {
-        "title": "Dangote, Others Get Less Than 50% Crude Allocation As NUPRC Cites Pricing Disputes For Supply Gaps - Arise News",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUU4zdVlBZWE1c0lXT1d3Z1k2Y0JfSkFRaFdVamZQdG5HeGM1TmFzdTBlMi1scDBVampEYnE5amJwUWpTUDVyZm1kRVlJTExaQWdkdUxOallTdThoc2VnZmRVMVFZQ0dZZ3Iwai1KXy1LSm03UzhHMWFWc2ZDc1FrSzVHRm1IOTBRd0xEUVg1aWJ3dHpZXzRCdnZrNWdnR1ZpOVdmVEhBTF96aDNSYWp2bXRFTXNya3VkOEE?oc=5",
-        "published": "Wed, 06 May 2026 07:00:00 GMT",
-        "source": "Arise News"
+        "title": "Crude Contracts and Royalties Limit Oil Available for Dangote Refinery - https://www.nigeriahousingmarket.com/",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0tmdDJTNWxCZnFOMDVxN2xzNjRpNWd3dWs1SmowUThkWk9NTlk3Y0MzNGFCXzNBU19kbE0tT1VkanZMb1g2bDc4dlI0QkxWbm1hT0pLakpmSUlOVkt1Nmh5TG5wUVloaUhXQ1piVEthbjJDdHpIcklNSTlsVTViNWQzUUQ3NWc4YjlhZ2lHNXkyeERPMzU3VQ?oc=5",
+        "published": "Mon, 12 Oct 2026 07:00:00 GMT",
+        "source": "https://www.nigeriahousingmarket.com/"
       },
       {
         "title": "Dangote takes 52.6m barrels as DCSO performance hits 97.4% \u2013 NUPRC - Punch Newspapers",
@@ -520,10 +520,10 @@
         "source": "Punch Newspapers"
       },
       {
-        "title": "NNPCL raises crude oil supply to Dangote Refinery \u2013 Report - APAnews - Agence de Presse Africaine",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHV2QXVfZTlDXzc3WHFkX1YtbWZtdWpwYWpFaEdEdnI3LTZBc2VqZlItX1lrVFRjejdhcWc1cEItdy1DN1hXWjgxTlJjTXNJRnhoZE5lUE1Ec1lxMjB1U2hsXzZiLVVFUFByOUkwVnpsWGJTLXB0WXI2RTdjLU9qN3VvOA?oc=5",
-        "published": "Thu, 09 Apr 2026 07:00:00 GMT",
-        "source": "APAnews - Agence de Presse Africaine"
+        "title": "FG presents trading platform for crude oil supply to Dangote Refinery, others - Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEZlX1FHY0Z0Z1pfR0hZOGtoak9nRXNaYTVjVU4zVmJiWVJxb1FiWkoweWJ2SExuWWtPYk9fVlpfOGtCRFh0VnY2WmM2X0x4bG1GT21qQndpYjB5M2stTE54eUg4c2JxdkJkWXFta0VrbkdVQjJ4cXJlQ3o4aFdzc3JHc0hUQXd2cllyV09ReG9LVmdkZW9LdDhGSGVlQm9iVlR2XzhZcmpUSXF5ajlDYUREWdIBuAFBVV95cUxNOUgwWmV5TU81emJXcVE1LWplQTE5UW9scVJ3SUtBRU1RVnZvOFpEUEhSMEJUWXZBckh1TGtNdlU1Q2ZaUURyNVJTUy1JUU5rMGxqM2pObDV6VFpFdVNrQ1ZOTkotMVV1aTlvMG95MmpMaERvWGlpQ0c3ZHRPdWZqSXBhclA0ZGNBQVA2b3JMcHp6OXllT1lVeElmQnZycU5lY0NTYkNYVnNkVGFoelU2cm9objBaa2pk?oc=5",
+        "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+        "source": "Vanguard News"
       }
     ],
     "freight_margins": [
@@ -540,22 +540,22 @@
         "source": "Business News Nigeria"
       },
       {
-        "title": "Dangote Refinery increases petrol price as crude tops $93 - Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHpDcFNacHZ0YzF6cFJTUVBtSWlHMkFSOWdpWFJ2WmVzNWJpbU93X09BT0tmMHEyM25WekJoelhDQWtBOWY3LVBvWXp6OVJOdGFCaXhfSVNSQ2dsZmpQZFEtdVhjVFg3Q0hLZDNfOGZ2bEpfMmw2Y2lTTFNBekJ4emkzS3Vra2dpSG9JcnB3?oc=5",
-        "published": "Fri, 21 Aug 2026 07:00:00 GMT",
-        "source": "Tribune Online"
-      },
-      {
-        "title": "Diesel Price News: Iran Conflict & Gulf Coast Market Shift - Argus Media",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM001MGVnalZ3WWlWRjZtM19sNVFNTUdXUW9mOUY2M1NMMC1RdUF4MFRsQ0JaNVV3dWN5clpfQkNiMWJiOWgxOUw2c19RZkstMGVwNFNoQVhscEpOdjRkS3hSTW1Bb2NrenA2T2tkOGlGOExQWEhGT19vdVJVUk9Da2REaHRJb2FQZ3pMS1RicUNBVUJxQ1hSeG91eGNPMFRHYU9FLXZMM0lCOExNSEJzaTlFMF9KRFdSaF8xVFJhODRnandyRHVTcE53?oc=5",
-        "published": "Tue, 17 Mar 2026 20:23:03 GMT",
-        "source": "Argus Media"
+        "title": "Dangote Refinery faces crisis as crude supply falls 62% - The Sun Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JQ3oyV1RVZnltSG1SRjVUNF90MUF3dnhveTJLejdvN1BXeVVQUGFLTWNQXzZSYUNJU1dSM3M0WllNQjJiOGxkNDJpYklMWlh5RzdNWm5nX2ZYM1U5cWttRmJGTl83MHJoUXFUWUtzZEZkemxXQTdpa0ppRVZvZw?oc=5",
+        "published": "Mon, 22 Jun 2026 07:00:00 GMT",
+        "source": "The Sun Nigeria"
       },
       {
         "title": "Dangote Refinery Designed For Global Markets, Not Domestic Crude \u2014 CEO - The Whistler Newspaper",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcko4ZjdsQnJWMnBLbzAtUWY3andxRDN2dGZjQXJxSVNjemhhQ3VPcF9ETFpoUmdJX3F2UTRLMk9ua0ZMSHJtQW1nVG1RM0c0ZUMybGltSHM4eWFucnhBdUU2X25TVS1qN3hfSE02eXViZkNYYlZzLWZUMEhzczF2MU5TVnotTmFvYzVNSGJjNFhtU3dIX3c?oc=5",
         "published": "Fri, 20 Feb 2026 08:00:00 GMT",
         "source": "The Whistler Newspaper"
+      },
+      {
+        "title": "Diesel Price News: Iran Conflict & Gulf Coast Market Shift - Argus Media",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM001MGVnalZ3WWlWRjZtM19sNVFNTUdXUW9mOUY2M1NMMC1RdUF4MFRsQ0JaNVV3dWN5clpfQkNiMWJiOWgxOUw2c19RZkstMGVwNFNoQVhscEpOdjRkS3hSTW1Bb2NrenA2T2tkOGlGOExQWEhGT19vdVJVUk9Da2REaHRJb2FQZ3pMS1RicUNBVUJxQ1hSeG91eGNPMFRHYU9FLXZMM0lCOExNSEJzaTlFMF9KRFdSaF8xVFJhODRnandyRHVTcE53?oc=5",
+        "published": "Tue, 17 Mar 2026 20:23:03 GMT",
+        "source": "Argus Media"
       }
     ],
     "block_trades": [
@@ -578,16 +578,16 @@
         "source": "Pulse Nigeria"
       },
       {
+        "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
+        "published": "Tue, 01 Dec 2026 06:32:55 GMT",
+        "source": "Businessfront"
+      },
+      {
         "title": "Dangote Refinery Shares Hit NGX December 1: How to Check Your IPO - MSME Africa",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2xzQXlaeFNidEs0a3BsYWtTeThwdS1zdUxDZzVzSmYxV0VZeHhUSjRCNmJtNHZKS3RoRWpGR2NSS1gtdExSNUdLUm9vQzNjQUU2eWhLN1lIU1JzZUpaSklfbnRYa3NJbWRqaEZsUEhqTzFoaHNCS2xGOWl6N3pyeW5wQUFyUXhjR05JX0tPLUs1Ujg?oc=5",
         "published": "Thu, 26 Nov 2026 08:00:00 GMT",
         "source": "MSME Africa"
-      },
-      {
-        "title": "Dangote Petroleum Refinery closes $2.5bn raise ahead of Lagos stock market debut - Capmad",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSzdOVDVaajBNc2otX2FNRU1mUVNTNkdxcGFNT1hnM0Y1WDJXbmlhSmVaQlcwUlFjQi11ckxSU3NEUUpLcDFIYURsQW4zaWJHV0Z4Z1dyLW1XMm5GQVRYaGhIWjAtM1BTY0trYjBjMWJQZklzLWtfR21xLWhQcy00a0l1b2NJZ1dyUTN6TWhTMVJ2MF9RMXBoZlFKUklGbGJ4NW56TFpsazhWUQ?oc=5",
-        "published": "Tue, 21 Jul 2026 07:00:00 GMT",
-        "source": "Capmad"
       }
     ],
     "fx_liquidity": [
@@ -610,16 +610,16 @@
         "source": "MarketForces Africa"
       },
       {
-        "title": "Nigeria\u2019s Net Forex Inflow dips 4.49% as CBN contributions plummet - Nigerian NewsDirect",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjVMM3ZMSTRBdU1IR1dvUEd1a21pUjBxM0E5cmFtTnBlS2tJNlZfRFl1anNEUzB2bnZPS2xzYUh0QjdtenQybkZWU3ZmRVMwS1pqamtNNVpKU0VFUjIzRE8xUnkwM1h3bFFDcVFFS3ljZm5HMFBsUzVtNURzaHktNHNqVm9nc3hWTzN1bFJhem1SMkhValBfQ2taVDI?oc=5",
-        "published": "Mon, 21 Apr 2025 07:00:00 GMT",
-        "source": "Nigerian NewsDirect"
-      },
-      {
         "title": "Naira Rides Soft As Nigeria Records Huge FX Outflow - MarketForces Africa",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeTZIMklOWU5EZXp1V016QlpweHA0b1k4X0liR1NVZzJMZkZwMXlEYk9PTTBUMGo5LUVMQWlwODZCTkEzOHJiblB6MWJLY0Jiekp6V2ZtY2JWOWlENXRwcXFIX3lVUDVhZHBjbEhHWDM2c1M2U1VhQTE1VTlWRVl0eF9lX2M?oc=5",
         "published": "Sun, 02 Apr 2023 07:00:00 GMT",
         "source": "MarketForces Africa"
+      },
+      {
+        "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnR1aWZjRmNUSVRqendQX2pDOUJYdm1KbXZoMWUtWVlsX1hzSVJQRnY4ckx0eF9CQXNUcVNMbjRZWmkzS0poLWtMZ012eEkwaC1mdENEMzFDNjhPdWhTRHM5TVViaDREendCVkgzWWZOWnFHZ3FjblBTLWVDaUhRbjhGbmRXanFsMXJTVW1BV3ZwYk0?oc=5",
+        "published": "Tue, 24 Feb 2026 08:00:00 GMT",
+        "source": "PM News Nigeria"
       }
     ]
   }
