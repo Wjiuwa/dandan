@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:02:42.826173+00:00",
+  "last_updated": "2026-12-18T21:24:42.117207+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1386.327847,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-30T03:22:54.277982+00:00",
-        "rate": 1346.223823
-      },
       {
         "t": "2026-10-30T11:49:28.859537+00:00",
         "rate": 1346.223823
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-18T17:02:42.826173+00:00",
         "rate": 1386.327847
+      },
+      {
+        "t": "2026-12-18T21:24:42.117207+00:00",
+        "rate": 1386.327847
       }
     ]
   },
@@ -560,16 +560,16 @@
     ],
     "block_trades": [
       {
+        "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
+        "published": "Tue, 01 Dec 2026 06:32:55 GMT",
+        "source": "Businessfront"
+      },
+      {
         "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
         "published": "Fri, 27 Nov 2026 08:00:00 GMT",
         "source": "Tribune Online"
-      },
-      {
-        "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut - Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYno5cld2VVB6NXl4RHhIbVJ0NzJNVVB1SzZJVFpsbTFEZXFJQ3ptV25lb3NJamYtSHMxeWNIa1lPdkR1Q0lXblBBVnlNRkxJUHg4c2cweThaLVhPa2ZELXRRM0NaSkt3MlQyZnM1bWI4b0E0OVZGNVRWS1dfb3JRUlp0OU5nejM3RUtxS3V6OW03VHNjanRtX3lRM1R5RkNjRUxNcTgzQVVwSWc0TC13UklFQVRWYnBSTWVqVGMxS1hWUQ?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "source": "Nairametrics"
       },
       {
         "title": "Dangote Refinery Eyes Early December NGX Listing After SEC Clearance | - Business Post Nigeria",
@@ -578,16 +578,16 @@
         "source": "Business Post Nigeria"
       },
       {
-        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - msmeafricaonline.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
-        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "source": "msmeafricaonline.com"
-      },
-      {
         "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
         "source": "Dabafinance"
+      },
+      {
+        "title": "Dangote Refinery to begin trading on NGX December 1 after massive IPO demand - Pulse Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHoxRVhTa0EwbXJjRlpPQkJxWDJZYjd1cFozcEdpQlB1bUFvaE9pMmdxd29BSEJPNFREYWh5alZaaUZac01YVE82MzRmalY1ejhfQjEzSkFJOWhNclQ2RXF3VnYwbDRrSk9oZHhaeDhjSnk3VDk1TjhFNDVNWUl1SXVqRE9ONEs4d21McFd1cw?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "source": "Pulse Nigeria"
       }
     ],
     "fx_liquidity": [
@@ -616,10 +616,10 @@
         "source": "MarketForces Africa"
       },
       {
-        "title": "How Nigeria\u2019s Currency Lost 140.96% Of Its Value Under Emefiele- Investigation - The Whistler Newspaper",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN24wLW9RaUhDMWpqeEtNa2pCQl9LaFRndGs2bXViSmdvcm5nU181cGMwYkRjc1Z0WDM2WHFDQnAxYzQwd1lBcUY4Qk0tLTZqQnAyZ1FJaGhSNHQzLXIwZDVPM09kUGxfellnQUR3RmkxNm5uanpYUDN0LTdqNlZpWEVwNVNYdFlsNlFPdkt3Y3VWeHpFQXlGTzFRbzZSeC1f?oc=5",
-        "published": "Thu, 26 Nov 2020 08:00:00 GMT",
-        "source": "The Whistler Newspaper"
+        "title": "Naira stays at N755/$ on low demand - Business News Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05VjdZMGFYS1prdUptb1htOTZVc2dnazF4b1pNWUVRUXVPMnJvc0ZLUFZnT0t3bmpRN01kVktrOWxtaFhZMDdPWF9jVHhwT1VKRWNIeWFUdjNfTjdWVlJ0b0ZhcGlzTnBVY0RmVTdnT0pRbWd0QXRzUEt3?oc=5",
+        "published": "Fri, 03 Mar 2023 08:00:00 GMT",
+        "source": "Business News Nigeria"
       }
     ]
   }
