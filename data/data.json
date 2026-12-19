@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T11:12:03.227081+00:00",
+  "last_updated": "2026-12-19T16:12:52.587888+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1390.370563,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-30T21:45:51.527723+00:00",
-        "rate": 1346.223823
-      },
       {
         "t": "2026-10-31T03:07:27.302883+00:00",
         "rate": 1345.473177
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-19T11:12:03.227081+00:00",
         "rate": 1390.370563
+      },
+      {
+        "t": "2026-12-19T16:12:52.587888+00:00",
+        "rate": 1390.370563
       }
     ]
   },
@@ -552,13 +552,19 @@
         "source": "The Whistler Newspaper"
       },
       {
-        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
+        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
         "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Investors King"
+        "source": "Stillwater Associates"
       }
     ],
     "block_trades": [
+      {
+        "title": "Dangote Refinery Begins Trading On NGX After Raising $2bn From IPO - Arise News",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2pOWEw2V29tY3JFOVJrb25FcWtrVHlRU3dtQUsweVNLNEh3Q3pJQXZQUTNxYzRTR2xHcjdUU0s4Mm5WS1FvN3Q2cnNqZExyNkMxY3ppdFA1SDFIQll6YmhhYWZ0TUR6dWdadmVQb1lPaWt3TEFFUUhyYWg1UjdMOS1qN1MtWHhkNVo0bWpFZTc?oc=5",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Arise News"
+      },
       {
         "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
@@ -576,12 +582,6 @@
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3Z4X3NFY1lnVjY1ZGpBajFHTUI3QkZ5RElGOWRIbHo2bndzOUdCaTFiOGc1RHV2NnJNWGg3Q1p1WTdrLTMyd0Y4Xzc2Zzl1R0MweUVvYlNwWEJObmtIbmM4WHpETHVjc2NaWHBJalVkZjYtLVNXTnNzMkJkQ0xmWHJQdmZaUm43bFNfdW95QmVacWxPUzB6cDFkZ3pmN1JZTkhV?oc=5",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
         "source": "Business Post Nigeria"
-      },
-      {
-        "title": "Dangote Refinery listing triggers N6.69trn sell-off on NSE - Blueprint Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRPT0pvM2p2YW9HUUFNMkNmd2F1U0dhVWoxMFRuS2haTDI2ejlFTjNtRWk0RHpxYTNSRlhMSk95U3JGU0hDbkRXMnA3a3BjMlpvUWlFUF8yY2NGV2paRk1vNVZWT3p3UnlPUERTaHE2Y1l6V1dRNmpMV2EyMDNOSkdEemdRc00?oc=5",
-        "published": "Fri, 27 Nov 2026 06:23:26 GMT",
-        "source": "Blueprint Newspapers"
       },
       {
         "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - msmeafricaonline.com",
