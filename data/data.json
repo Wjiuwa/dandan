@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T02:58:51.932954+00:00",
+  "last_updated": "2026-12-19T11:12:03.227081+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1390.370563,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-30T17:24:39.216608+00:00",
-        "rate": 1346.223823
-      },
       {
         "t": "2026-10-30T21:45:51.527723+00:00",
         "rate": 1346.223823
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-19T02:58:51.932954+00:00",
         "rate": 1390.370563
+      },
+      {
+        "t": "2026-12-19T11:12:03.227081+00:00",
+        "rate": 1390.370563
       }
     ]
   },
@@ -540,22 +540,22 @@
         "source": "Business News Nigeria"
       },
       {
-        "title": "Dangote Refinery Designed For Global Markets, Not Domestic Crude \u2014 CEO - The Whistler Newspaper",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcko4ZjdsQnJWMnBLbzAtUWY3andxRDN2dGZjQXJxSVNjemhhQ3VPcF9ETFpoUmdJX3F2UTRLMk9ua0ZMSHJtQW1nVG1RM0c0ZUMybGltSHM4eWFucnhBdUU2X25TVS1qN3hfSE02eXViZkNYYlZzLWZUMEhzczF2MU5TVnotTmFvYzVNSGJjNFhtU3dIX3c?oc=5",
-        "published": "Fri, 20 Feb 2026 08:00:00 GMT",
-        "source": "The Whistler Newspaper"
-      },
-      {
         "title": "Diesel Price News: Iran Conflict & Gulf Coast Market Shift - Argus Media",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM001MGVnalZ3WWlWRjZtM19sNVFNTUdXUW9mOUY2M1NMMC1RdUF4MFRsQ0JaNVV3dWN5clpfQkNiMWJiOWgxOUw2c19RZkstMGVwNFNoQVhscEpOdjRkS3hSTW1Bb2NrenA2T2tkOGlGOExQWEhGT19vdVJVUk9Da2REaHRJb2FQZ3pMS1RicUNBVUJxQ1hSeG91eGNPMFRHYU9FLXZMM0lCOExNSEJzaTlFMF9KRFdSaF8xVFJhODRnandyRHVTcE53?oc=5",
         "published": "Tue, 17 Mar 2026 20:23:03 GMT",
         "source": "Argus Media"
       },
       {
-        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
+        "title": "Dangote Refinery Designed For Global Markets, Not Domestic Crude \u2014 CEO - The Whistler Newspaper",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcko4ZjdsQnJWMnBLbzAtUWY3andxRDN2dGZjQXJxSVNjemhhQ3VPcF9ETFpoUmdJX3F2UTRLMk9ua0ZMSHJtQW1nVG1RM0c0ZUMybGltSHM4eWFucnhBdUU2X25TVS1qN3hfSE02eXViZkNYYlZzLWZUMEhzczF2MU5TVnotTmFvYzVNSGJjNFhtU3dIX3c?oc=5",
+        "published": "Fri, 20 Feb 2026 08:00:00 GMT",
+        "source": "The Whistler Newspaper"
+      },
+      {
+        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
         "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Stillwater Associates"
+        "source": "Investors King"
       }
     ],
     "block_trades": [
@@ -578,16 +578,16 @@
         "source": "Business Post Nigeria"
       },
       {
+        "title": "Dangote Refinery listing triggers N6.69trn sell-off on NSE - Blueprint Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHRPT0pvM2p2YW9HUUFNMkNmd2F1U0dhVWoxMFRuS2haTDI2ejlFTjNtRWk0RHpxYTNSRlhMSk95U3JGU0hDbkRXMnA3a3BjMlpvUWlFUF8yY2NGV2paRk1vNVZWT3p3UnlPUERTaHE2Y1l6V1dRNmpMV2EyMDNOSkdEemdRc00?oc=5",
+        "published": "Fri, 27 Nov 2026 06:23:26 GMT",
+        "source": "Blueprint Newspapers"
+      },
+      {
         "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - msmeafricaonline.com",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
         "published": "Wed, 02 Dec 2026 08:00:00 GMT",
         "source": "msmeafricaonline.com"
-      },
-      {
-        "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Dabafinance"
       }
     ],
     "fx_liquidity": [
