@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:12:52.587888+00:00",
+  "last_updated": "2026-12-19T20:40:39.067363+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1390.370563,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-10-31T03:07:27.302883+00:00",
-        "rate": 1345.473177
-      },
       {
         "t": "2026-10-31T11:23:18.506291+00:00",
         "rate": 1345.473177
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-19T16:12:52.587888+00:00",
         "rate": 1390.370563
+      },
+      {
+        "t": "2026-12-19T20:40:39.067363+00:00",
+        "rate": 1390.370563
       }
     ]
   },
@@ -572,12 +572,6 @@
         "source": "Businessfront"
       },
       {
-        "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "source": "Tribune Online"
-      },
-      {
         "title": "Dangote Refinery Eyes Early December NGX Listing After SEC Clearance | - Business Post Nigeria",
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3Z4X3NFY1lnVjY1ZGpBajFHTUI3QkZ5RElGOWRIbHo2bndzOUdCaTFiOGc1RHV2NnJNWGg3Q1p1WTdrLTMyd0Y4Xzc2Zzl1R0MweUVvYlNwWEJObmtIbmM4WHpETHVjc2NaWHBJalVkZjYtLVNXTnNzMkJkQ0xmWHJQdmZaUm43bFNfdW95QmVacWxPUzB6cDFkZ3pmN1JZTkhV?oc=5",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
@@ -588,6 +582,12 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
         "published": "Wed, 02 Dec 2026 08:00:00 GMT",
         "source": "msmeafricaonline.com"
+      },
+      {
+        "title": "Dangote Refinery to begin trading on NGX December 1 after massive IPO demand - Pulse Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHoxRVhTa0EwbXJjRlpPQkJxWDJZYjd1cFozcEdpQlB1bUFvaE9pMmdxd29BSEJPNFREYWh5alZaaUZac01YVE82MzRmalY1ejhfQjEzSkFJOWhNclQ2RXF3VnYwbDRrSk9oZHhaeDhjSnk3VDk1TjhFNDVNWUl1SXVqRE9ONEs4d21McFd1cw?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "source": "Pulse Nigeria"
       }
     ],
     "fx_liquidity": [
