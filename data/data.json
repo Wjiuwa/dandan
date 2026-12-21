@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T20:54:02.006426+00:00",
+  "last_updated": "2026-12-21T02:59:28.748014+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -8,13 +8,9 @@
     "valuation_usd_billion": 49
   },
   "fx": {
-    "usd_ngn": 1390.524198,
+    "usd_ngn": 1384.25881,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-01T12:14:50.050460+00:00",
-        "rate": 1345.490981
-      },
       {
         "t": "2026-11-01T21:27:42.781319+00:00",
         "rate": 1345.490981
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-20T20:54:02.006426+00:00",
         "rate": 1390.524198
+      },
+      {
+        "t": "2026-12-21T02:59:28.748014+00:00",
+        "rate": 1384.25881
       }
     ]
   },
@@ -560,12 +560,6 @@
     ],
     "block_trades": [
       {
-        "title": "Dangote Refinery Begins Trading On NGX After Raising $2bn From IPO - Arise News",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU2pOWEw2V29tY3JFOVJrb25FcWtrVHlRU3dtQUsweVNLNEh3Q3pJQXZQUTNxYzRTR2xHcjdUU0s4Mm5WS1FvN3Q2cnNqZExyNkMxY3ppdFA1SDFIQll6YmhhYWZ0TUR6dWdadmVQb1lPaWt3TEFFUUhyYWg1UjdMOS1qN1MtWHhkNVo0bWpFZTc?oc=5",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Arise News"
-      },
-      {
         "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -588,6 +582,12 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
         "published": "Wed, 02 Dec 2026 08:00:00 GMT",
         "source": "msmeafricaonline.com"
+      },
+      {
+        "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Dabafinance"
       }
     ],
     "fx_liquidity": [
