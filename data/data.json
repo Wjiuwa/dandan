@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T02:59:28.748014+00:00",
+  "last_updated": "2026-12-21T13:45:18.812861+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1384.25881,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-01T21:27:42.781319+00:00",
-        "rate": 1345.490981
-      },
       {
         "t": "2026-11-02T03:12:48.573820+00:00",
         "rate": 1348.44829
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-21T02:59:28.748014+00:00",
         "rate": 1384.25881
+      },
+      {
+        "t": "2026-12-21T13:45:18.812861+00:00",
+        "rate": 1384.25881
       }
     ]
   },
@@ -534,6 +534,12 @@
         "source": "Crude Oil Prices Today | OilPrice.com"
       },
       {
+        "title": "Dangote Refinery increases petrol price as crude tops $93 - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRHpDcFNacHZ0YzF6cFJTUVBtSWlHMkFSOWdpWFJ2WmVzNWJpbU93X09BT0tmMHEyM25WekJoelhDQWtBOWY3LVBvWXp6OVJOdGFCaXhfSVNSQ2dsZmpQZFEtdVhjVFg3Q0hLZDNfOGZ2bEpfMmw2Y2lTTFNBekJ4emkzS3Vra2dpSG9JcnB3?oc=5",
+        "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+        "source": "Tribune Online"
+      },
+      {
         "title": "Dangote Refinery and the wrong question investors are asking - Business News Nigeria",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObU0wUVF2ZkxqaERZNDZzWlFHVmRlOFRMQ1ZjZC1XTUd5LXJkZEJiVnVfOVA3NjdXU1ZobTlwYl9IX2dTeUlGdEpTdHVjQnFqQXlJRXFzekpNeV9lRlNIbm84Nk1DTlZTOTVkckp0ZEVua1A0MkRZekFqOFN6eHZIM1BOSVJiM1BiS3VQWnByb1ZFNV9zdlN5OVMwYXlEOFdHVlE?oc=5",
         "published": "Wed, 23 Sep 2026 07:00:00 GMT",
@@ -550,12 +556,6 @@
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcko4ZjdsQnJWMnBLbzAtUWY3andxRDN2dGZjQXJxSVNjemhhQ3VPcF9ETFpoUmdJX3F2UTRLMk9ua0ZMSHJtQW1nVG1RM0c0ZUMybGltSHM4eWFucnhBdUU2X25TVS1qN3hfSE02eXViZkNYYlZzLWZUMEhzczF2MU5TVnotTmFvYzVNSGJjNFhtU3dIX3c?oc=5",
         "published": "Fri, 20 Feb 2026 08:00:00 GMT",
         "source": "The Whistler Newspaper"
-      },
-      {
-        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
-        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Stillwater Associates"
       }
     ],
     "block_trades": [
@@ -572,16 +572,16 @@
         "source": "Business Post Nigeria"
       },
       {
+        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
+        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "source": "MSME Africa"
+      },
+      {
         "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut - Nairametrics",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYno5cld2VVB6NXl4RHhIbVJ0NzJNVVB1SzZJVFpsbTFEZXFJQ3ptV25lb3NJamYtSHMxeWNIa1lPdkR1Q0lXblBBVnlNRkxJUHg4c2cweThaLVhPa2ZELXRRM0NaSkt3MlQyZnM1bWI4b0E0OVZGNVRWS1dfb3JRUlp0OU5nejM3RUtxS3V6OW03VHNjanRtX3lRM1R5RkNjRUxNcTgzQVVwSWc0TC13UklFQVRWYnBSTWVqVGMxS1hWUQ?oc=5",
         "published": "Thu, 26 Nov 2026 08:00:00 GMT",
         "source": "Nairametrics"
-      },
-      {
-        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - msmeafricaonline.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
-        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-        "source": "msmeafricaonline.com"
       },
       {
         "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
