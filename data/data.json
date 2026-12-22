@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T04:45:29.040257+00:00",
+  "last_updated": "2026-12-22T13:08:15.209207+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1387.057971,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-03T00:09:34.685929+00:00",
-        "rate": 1348.44829
-      },
       {
         "t": "2026-11-03T13:12:28.996026+00:00",
         "rate": 1345.872636
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-22T04:45:29.040257+00:00",
         "rate": 1387.057971
+      },
+      {
+        "t": "2026-12-22T13:08:15.209207+00:00",
+        "rate": 1387.057971
       }
     ]
   },
@@ -578,25 +578,19 @@
         "source": "MSME Africa"
       },
       {
-        "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut - Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYno5cld2VVB6NXl4RHhIbVJ0NzJNVVB1SzZJVFpsbTFEZXFJQ3ptV25lb3NJamYtSHMxeWNIa1lPdkR1Q0lXblBBVnlNRkxJUHg4c2cweThaLVhPa2ZELXRRM0NaSkt3MlQyZnM1bWI4b0E0OVZGNVRWS1dfb3JRUlp0OU5nejM3RUtxS3V6OW03VHNjanRtX3lRM1R5RkNjRUxNcTgzQVVwSWc0TC13UklFQVRWYnBSTWVqVGMxS1hWUQ?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "source": "Nairametrics"
-      },
-      {
         "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
         "source": "Dabafinance"
+      },
+      {
+        "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
+        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "source": "Tribune Online"
       }
     ],
     "fx_liquidity": [
-      {
-        "title": "Forex inflow rises 36.5% to $33.76bn in five months - Vanguard News",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDJOWnFCZEdhM3V2NlhyUWVQM21HaW1JR29CeEt1T1UxUlhNMU51eklkZEpCVjhvN3hpV2lwMWprWTZkWXFnWkpqU2xsSWFxOTVxSE1PTjd2ZlZrdnNUZWJKSGFVR3ZXV3pqZW9sS3RjbnNSV1QyN25VRWpzbklqM1BiVHRrdUhvMkhnWjRMONIBlAFBVV95cUxOS3dDWmJoWEVDQWRoOEtobldUQ3BkOHZzTW9tZ0ZoQzRFNE5TMGpYb215d3RVQm1NNjRYZ0tIMnh5eWdJN0w5SVg4VUhzU3BzbXdyaWJVSm8wSUlZbUsxb05sN1ZsMVVJNUJlRmhtRC1HM0s3aWpfN21FWjgxOEhlbkdHVlBBbV9qNzh2b0JqVUw2dGoz?oc=5",
-        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "source": "Vanguard News"
-      },
       {
         "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
@@ -604,10 +598,10 @@
         "source": "MarketForces Africa"
       },
       {
-        "title": "Naira Appreciates to N1,347 in Official Market, N1,378/$1 at Parallel - Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdG5Zbk1UekJPc21LY1lPMjBTVlVkSndIN0t4a2MxMVAxbW0zVU56QkNTV1VrV0hnLWlpc0xJZkRTQldhdWd1UW9XTjBhTmVzY0ljYmtEdTNrVVNkSV9vMVJJQTYwdExsUWpLSlNiakVLWjRGMkN3R2JXelltbVFOY1UyVnBwZ09RYjJTN0V3RUpfSTJDcmVVUW52WEROcWYteTdWY0RUYm8?oc=5",
-        "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-        "source": "Business Post Nigeria"
+        "title": "Forex inflow rises 36.5% to $33.76bn in five months - Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDJOWnFCZEdhM3V2NlhyUWVQM21HaW1JR29CeEt1T1UxUlhNMU51eklkZEpCVjhvN3hpV2lwMWprWTZkWXFnWkpqU2xsSWFxOTVxSE1PTjd2ZlZrdnNUZWJKSGFVR3ZXV3pqZW9sS3RjbnNSV1QyN25VRWpzbklqM1BiVHRrdUhvMkhnWjRMONIBlAFBVV95cUxOS3dDWmJoWEVDQWRoOEtobldUQ3BkOHZzTW9tZ0ZoQzRFNE5TMGpYb215d3RVQm1NNjRYZ0tIMnh5eWdJN0w5SVg4VUhzU3BzbXdyaWJVSm8wSUlZbUsxb05sN1ZsMVVJNUJlRmhtRC1HM0s3aWpfN21FWjgxOEhlbkdHVlBBbV9qNzh2b0JqVUw2dGoz?oc=5",
+        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "source": "Vanguard News"
       },
       {
         "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
@@ -620,6 +614,12 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzhkT1liSjRFLXZ3YlZaMnFvdnJUTHZCX2JxcUJsS1lqaTRqRmdsSHRNU1BfS1ZaNTZSV0YwNDMzRnAxYXVRbW9vMW81ZW10REJPYWM3aFJmQ0ZtYmpJRTRKZjRCWkdEOUdjSXRDX3FjN2REWnZOdW5MR0JqRU5RaTVTYUZMd1VJTlc3c29VWFhZY0tzeGo40gGcAUFVX3lxTE1nQ2s2SmpIb1k5NDdZeFVCUElIMUsyMTBlX0VhVHV0U0VYWDlocGNLR3VxWFRwamtMZ25hclNaS1c3REFKWTc1c1ZfTGU1U1RkSjVOMTlLbGt6Mk9BODhybkJlZ1V0TnZqVGkxSXpjaGI1azVaTWJGQ3ZtWHhNNS1XNlpVbEdoem1UMVpMOWZ5aXV1Ry1xQ2FQTjQ3eA?oc=5",
         "published": "Tue, 08 Sep 2026 07:00:00 GMT",
         "source": "Vanguard News"
+      },
+      {
+        "title": "Amid Reforms, Nigeria\u2019s Forex Market Records $1.83bn Turnover in One Week - Arise News",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmRpMHFpNXlJRW9lakxLTkN3b2xILWlqYnRPODhtSjJGWWExYjRSSmE5TkltYjFHR3B5bGdHWHBjTVZtM05rUndHRC16UGQzMExZQjN1ajRNblpZd3VOSzVib1JXMVJKb3c0UXp0YkFMa29IS3FMWnFUUjJkRjVHNTNISmI1UmI1WkNEMEZPdS1LZ1VYTmhZ?oc=5",
+        "published": "Sat, 10 Feb 2024 08:00:00 GMT",
+        "source": "Arise News"
       }
     ]
   }
