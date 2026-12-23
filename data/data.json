@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T03:56:17.109710+00:00",
+  "last_updated": "2026-12-23T12:50:55.153705+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1398.160694,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-04T03:47:16.122263+00:00",
-        "rate": 1346.069771
-      },
       {
         "t": "2026-11-04T13:26:20.778920+00:00",
         "rate": 1346.069771
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-23T03:56:17.109710+00:00",
         "rate": 1398.160694
+      },
+      {
+        "t": "2026-12-23T12:50:55.153705+00:00",
+        "rate": 1398.160694
       }
     ]
   },
@@ -552,10 +552,10 @@
         "source": "The Whistler Newspaper"
       },
       {
-        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
+        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
         "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Investors King"
+        "source": "Stillwater Associates"
       }
     ],
     "block_trades": [
@@ -592,16 +592,16 @@
     ],
     "fx_liquidity": [
       {
-        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
-        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-        "source": "MarketForces Africa"
-      },
-      {
         "title": "Forex inflow rises 36.5% to $33.76bn in five months - Vanguard News",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDJOWnFCZEdhM3V2NlhyUWVQM21HaW1JR29CeEt1T1UxUlhNMU51eklkZEpCVjhvN3hpV2lwMWprWTZkWXFnWkpqU2xsSWFxOTVxSE1PTjd2ZlZrdnNUZWJKSGFVR3ZXV3pqZW9sS3RjbnNSV1QyN25VRWpzbklqM1BiVHRrdUhvMkhnWjRMONIBlAFBVV95cUxOS3dDWmJoWEVDQWRoOEtobldUQ3BkOHZzTW9tZ0ZoQzRFNE5TMGpYb215d3RVQm1NNjRYZ0tIMnh5eWdJN0w5SVg4VUhzU3BzbXdyaWJVSm8wSUlZbUsxb05sN1ZsMVVJNUJlRmhtRC1HM0s3aWpfN21FWjgxOEhlbkdHVlBBbV9qNzh2b0JqVUw2dGoz?oc=5",
         "published": "Wed, 30 Sep 2026 07:00:00 GMT",
         "source": "Vanguard News"
+      },
+      {
+        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
+        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+        "source": "MarketForces Africa"
       },
       {
         "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
