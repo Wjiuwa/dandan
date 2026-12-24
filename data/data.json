@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T12:55:22.825402+00:00",
+  "last_updated": "2026-12-24T22:18:33.562044+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1398.91711,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-05T13:40:35.852013+00:00",
-        "rate": 1346.474525
-      },
       {
         "t": "2026-11-05T22:59:53.328634+00:00",
         "rate": 1346.474525
@@ -490,22 +486,26 @@
       {
         "t": "2026-12-24T12:55:22.825402+00:00",
         "rate": 1398.91711
+      },
+      {
+        "t": "2026-12-24T22:18:33.562044+00:00",
+        "rate": 1398.91711
       }
     ]
   },
   "news": {
     "utilization": [
       {
-        "title": "Dangote takes 52.6m barrels as DCSO performance hits 97.4% \u2013 NUPRC - Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNMQngzdjJKWVQ0cDZzNU41RG9XcTJma1VZODh0UDNxdlFiMVlTWlFPSmxJZExJdVctQUpESXk2UDVUV3ZzQ2NGc0RrbWtxbGVKU1F0eFZzbEl3Ni1TM1pQUElhQ0tFTTAtYXdvb1dCY3Jqb0g5YWk3aG9EZ2lRY0xUU1RPSVBnUFh1Qg?oc=5",
-        "published": "Mon, 10 Aug 2026 07:00:00 GMT",
-        "source": "Punch Newspapers"
-      },
-      {
         "title": "Africa\u2019s top oil producer admits crude supply limits behind Dangote\u2019s imports as the continent's largest refinery expands - Business Insider Africa",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVVpV0dWY2U3Y0JtTm13ZldYYlF4bUcwQ3h2ajRLLWxNT2NHUmVicDl5RGlabWhxYnlJc21BbmRhWm9JYzdMN0tIc1ZRd3VFandHaDJVemllRGZjRUlsc0hLSWdPRDlXelByb3VmZVNXRkJWNHM4Y3NmWXJHN0V5OUxWX3NldENFUG5WeEVHdExXTG11bF9iT29xSmRuVGkxdDRVZnNINXEzSVh6WjI2dkdDVm45ekgzLWhsUWZJeThLa2JQcG5iUEltXzN0cFBLWG9QYy1R?oc=5",
         "published": "Sat, 10 Oct 2026 07:00:00 GMT",
         "source": "Business Insider Africa"
+      },
+      {
+        "title": "Dangote takes 52.6m barrels as DCSO performance hits 97.4% \u2013 NUPRC - Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNMQngzdjJKWVQ0cDZzNU41RG9XcTJma1VZODh0UDNxdlFiMVlTWlFPSmxJZExJdVctQUpESXk2UDVUV3ZzQ2NGc0RrbWtxbGVKU1F0eFZzbEl3Ni1TM1pQUElhQ0tFTTAtYXdvb1dCY3Jqb0g5YWk3aG9EZ2lRY0xUU1RPSVBnUFh1Qg?oc=5",
+        "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "source": "Punch Newspapers"
       },
       {
         "title": "NNPC to increase crude oil supply to Dangote Refinery to seven cargoes - Vanguard News",
@@ -552,10 +552,10 @@
         "source": "The Whistler Newspaper"
       },
       {
-        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
-        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Stillwater Associates"
+        "title": "How to Calculate Dangote Oil Refinery\u2019s Valuation - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmVqQlhBWkVMTEhKeGRrRWM5UkhDU1JWRndXNlc0RXBheWp5VENNUEtHRGZxczJxU2E3ZmRrelRKNWpGaklKQ0xjMl9YNFZ2OWpESjZRcmw1bTkyczlrVnRWX2tzUFkwektnamdsTHcwMTZ1TE1FbW9lV29jUzNnb3BmOVhLUmxQdm9VdA?oc=5",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "source": "Dabafinance"
       }
     ],
     "block_trades": [
@@ -572,9 +572,15 @@
         "source": "Business Post Nigeria"
       },
       {
-        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - MSME Africa",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
-        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
+        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+        "source": "Tribune Online"
+      },
+      {
+        "title": "Dangote Refinery Allots 5.33 Billion Shares to Investors \u2013 What Happens Now - MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTVIb3lNMDlsQVRUbHU2UnhERUJ2c2Y1Sl9ER2dwN0RRTEhRZ0ZKbFRmRXMxT0thQ3A3MzUwWUd4UDRiN2R0LXROTjB1YU82Wlc5Zkk0X1ZTdWhHb0RsWVVjczBzMEkySFRBNzR3ekdTN3pCQzBMMjk4SDVLSVFyMA?oc=5",
+        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
         "source": "MSME Africa"
       },
       {
@@ -582,12 +588,6 @@
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
         "source": "Dabafinance"
-      },
-      {
-        "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "source": "Tribune Online"
       }
     ],
     "fx_liquidity": [
