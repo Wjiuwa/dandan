@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:23:26.534914+00:00",
+  "last_updated": "2026-12-24T03:59:27.021019+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -8,13 +8,9 @@
     "valuation_usd_billion": 49
   },
   "fx": {
-    "usd_ngn": 1398.160694,
+    "usd_ngn": 1398.91711,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-04T22:58:35.658444+00:00",
-        "rate": 1346.069771
-      },
       {
         "t": "2026-11-05T04:05:14.503793+00:00",
         "rate": 1346.474525
@@ -490,22 +486,26 @@
       {
         "t": "2026-12-23T22:23:26.534914+00:00",
         "rate": 1398.160694
+      },
+      {
+        "t": "2026-12-24T03:59:27.021019+00:00",
+        "rate": 1398.91711
       }
     ]
   },
   "news": {
     "utilization": [
       {
-        "title": "Dangote takes 52.6m barrels as DCSO performance hits 97.4% \u2013 NUPRC - Punch Newspapers",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNMQngzdjJKWVQ0cDZzNU41RG9XcTJma1VZODh0UDNxdlFiMVlTWlFPSmxJZExJdVctQUpESXk2UDVUV3ZzQ2NGc0RrbWtxbGVKU1F0eFZzbEl3Ni1TM1pQUElhQ0tFTTAtYXdvb1dCY3Jqb0g5YWk3aG9EZ2lRY0xUU1RPSVBnUFh1Qg?oc=5",
-        "published": "Mon, 10 Aug 2026 07:00:00 GMT",
-        "source": "Punch Newspapers"
-      },
-      {
         "title": "Africa\u2019s top oil producer admits crude supply limits behind Dangote\u2019s imports as the continent's largest refinery expands - Business Insider Africa",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTVVpV0dWY2U3Y0JtTm13ZldYYlF4bUcwQ3h2ajRLLWxNT2NHUmVicDl5RGlabWhxYnlJc21BbmRhWm9JYzdMN0tIc1ZRd3VFandHaDJVemllRGZjRUlsc0hLSWdPRDlXelByb3VmZVNXRkJWNHM4Y3NmWXJHN0V5OUxWX3NldENFUG5WeEVHdExXTG11bF9iT29xSmRuVGkxdDRVZnNINXEzSVh6WjI2dkdDVm45ekgzLWhsUWZJeThLa2JQcG5iUEltXzN0cFBLWG9QYy1R?oc=5",
         "published": "Sat, 10 Oct 2026 07:00:00 GMT",
         "source": "Business Insider Africa"
+      },
+      {
+        "title": "Dangote takes 52.6m barrels as DCSO performance hits 97.4% \u2013 NUPRC - Punch Newspapers",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNMQngzdjJKWVQ0cDZzNU41RG9XcTJma1VZODh0UDNxdlFiMVlTWlFPSmxJZExJdVctQUpESXk2UDVUV3ZzQ2NGc0RrbWtxbGVKU1F0eFZzbEl3Ni1TM1pQUElhQ0tFTTAtYXdvb1dCY3Jqb0g5YWk3aG9EZ2lRY0xUU1RPSVBnUFh1Qg?oc=5",
+        "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+        "source": "Punch Newspapers"
       },
       {
         "title": "NNPC to increase crude oil supply to Dangote Refinery to seven cargoes - Vanguard News",
@@ -572,36 +572,36 @@
         "source": "Business Post Nigeria"
       },
       {
-        "title": "Dangote Refinery Allots 5.33 Billion Shares to Investors \u2013 What Happens Now - MSME Africa",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTTVIb3lNMDlsQVRUbHU2UnhERUJ2c2Y1Sl9ER2dwN0RRTEhRZ0ZKbFRmRXMxT0thQ3A3MzUwWUd4UDRiN2R0LXROTjB1YU82Wlc5Zkk0X1ZTdWhHb0RsWVVjczBzMEkySFRBNzR3ekdTN3pCQzBMMjk4SDVLSVFyMA?oc=5",
-        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
+        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
         "source": "MSME Africa"
-      },
-      {
-        "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
-        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-        "source": "Dabafinance"
       },
       {
         "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
         "published": "Fri, 27 Nov 2026 08:00:00 GMT",
         "source": "Tribune Online"
+      },
+      {
+        "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Dabafinance"
       }
     ],
     "fx_liquidity": [
-      {
-        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
-        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-        "source": "MarketForces Africa"
-      },
       {
         "title": "Forex inflow rises 36.5% to $33.76bn in five months - Vanguard News",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDJOWnFCZEdhM3V2NlhyUWVQM21HaW1JR29CeEt1T1UxUlhNMU51eklkZEpCVjhvN3hpV2lwMWprWTZkWXFnWkpqU2xsSWFxOTVxSE1PTjd2ZlZrdnNUZWJKSGFVR3ZXV3pqZW9sS3RjbnNSV1QyN25VRWpzbklqM1BiVHRrdUhvMkhnWjRMONIBlAFBVV95cUxOS3dDWmJoWEVDQWRoOEtobldUQ3BkOHZzTW9tZ0ZoQzRFNE5TMGpYb215d3RVQm1NNjRYZ0tIMnh5eWdJN0w5SVg4VUhzU3BzbXdyaWJVSm8wSUlZbUsxb05sN1ZsMVVJNUJlRmhtRC1HM0s3aWpfN21FWjgxOEhlbkdHVlBBbV9qNzh2b0JqVUw2dGoz?oc=5",
         "published": "Wed, 30 Sep 2026 07:00:00 GMT",
         "source": "Vanguard News"
+      },
+      {
+        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
+        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+        "source": "MarketForces Africa"
       },
       {
         "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
@@ -610,16 +610,16 @@
         "source": "PM News Nigeria"
       },
       {
+        "title": "Forex Inflow Jumps 36.5% to $33.76bn in Five Months - Economic Confidential",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UTZtTEczVS1iNG5RQkVpX0hsWmFoRkVwV3dfSEhMb1VaWm1zQ1JoOTZRNTMzaU10QXZWeW1UV25SX3F6VU03RTE4X1RjckJmMzlDMEJOb2VmUnJjQkUzZHFn?oc=5",
+        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+        "source": "Economic Confidential"
+      },
+      {
         "title": "Foreign investors pull out N266bn from Nigeria in 3 yrs - Vanguard News",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzhkT1liSjRFLXZ3YlZaMnFvdnJUTHZCX2JxcUJsS1lqaTRqRmdsSHRNU1BfS1ZaNTZSV0YwNDMzRnAxYXVRbW9vMW81ZW10REJPYWM3aFJmQ0ZtYmpJRTRKZjRCWkdEOUdjSXRDX3FjN2REWnZOdW5MR0JqRU5RaTVTYUZMd1VJTlc3c29VWFhZY0tzeGo40gGcAUFVX3lxTE1nQ2s2SmpIb1k5NDdZeFVCUElIMUsyMTBlX0VhVHV0U0VYWDlocGNLR3VxWFRwamtMZ25hclNaS1c3REFKWTc1c1ZfTGU1U1RkSjVOMTlLbGt6Mk9BODhybkJlZ1V0TnZqVGkxSXpjaGI1azVaTWJGQ3ZtWHhNNS1XNlpVbEdoem1UMVpMOWZ5aXV1Ry1xQ2FQTjQ3eA?oc=5",
         "published": "Tue, 08 Sep 2026 07:00:00 GMT",
         "source": "Vanguard News"
-      },
-      {
-        "title": "Amid Reforms, Nigeria\u2019s Forex Market Records $1.83bn Turnover in One Week - Arise News",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmRpMHFpNXlJRW9lakxLTkN3b2xILWlqYnRPODhtSjJGWWExYjRSSmE5TkltYjFHR3B5bGdHWHBjTVZtM05rUndHRC16UGQzMExZQjN1ajRNblpZd3VOSzVib1JXMVJKb3c0UXp0YkFMa29IS3FMWnFUUjJkRjVHNTNISmI1UmI1WkNEMEZPdS1LZ1VYTmhZ?oc=5",
-        "published": "Sat, 10 Feb 2024 08:00:00 GMT",
-        "source": "Arise News"
       }
     ]
   }
