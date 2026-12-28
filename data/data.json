@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:39:54.445223+00:00",
+  "last_updated": "2026-12-28T03:47:58.304042+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -8,13 +8,9 @@
     "valuation_usd_billion": 49
   },
   "fx": {
-    "usd_ngn": 1395.269188,
+    "usd_ngn": 1395.698493,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-08T21:27:03.862241+00:00",
-        "rate": 1347.744892
-      },
       {
         "t": "2026-11-09T03:32:07.297045+00:00",
         "rate": 1346.24421
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-27T21:39:54.445223+00:00",
         "rate": 1395.269188
+      },
+      {
+        "t": "2026-12-28T03:47:58.304042+00:00",
+        "rate": 1395.698493
       }
     ]
   },
@@ -560,6 +560,12 @@
     ],
     "block_trades": [
       {
+        "title": "Dangote Refinery Eyes Early December NGX Listing After SEC Clearance | - Business Post Nigeria",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3Z4X3NFY1lnVjY1ZGpBajFHTUI3QkZ5RElGOWRIbHo2bndzOUdCaTFiOGc1RHV2NnJNWGg3Q1p1WTdrLTMyd0Y4Xzc2Zzl1R0MweUVvYlNwWEJObmtIbmM4WHpETHVjc2NaWHBJalVkZjYtLVNXTnNzMkJkQ0xmWHJQdmZaUm43bFNfdW95QmVacWxPUzB6cDFkZ3pmN1JZTkhV?oc=5",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "Business Post Nigeria"
+      },
+      {
         "title": "Nigeria\u2019s Dangote refinery to list on NGX today after historic IPO - Businessfront",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TUl9DS3FBNGpfR1k0S3JHRkg2ZjJhZXZJQ0ZMSHZ1YlZSWWNpSWpKQ2t6TGFIb213N1lPVnB1VXJERWMteTl5elNLdDVfR2RHWXVpQ3J2SGhWUHBPWHZodWJoMGFGS0QyOFdLMUtkUGhHMnFNMXFCVDR6VHhodw?oc=5",
         "published": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -572,22 +578,16 @@
         "source": "MSME Africa"
       },
       {
-        "title": "Dangote Refinery Eyes Early December NGX Listing After SEC Clearance | - Business Post Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3Z4X3NFY1lnVjY1ZGpBajFHTUI3QkZ5RElGOWRIbHo2bndzOUdCaTFiOGc1RHV2NnJNWGg3Q1p1WTdrLTMyd0Y4Xzc2Zzl1R0MweUVvYlNwWEJObmtIbmM4WHpETHVjc2NaWHBJalVkZjYtLVNXTnNzMkJkQ0xmWHJQdmZaUm43bFNfdW95QmVacWxPUzB6cDFkZ3pmN1JZTkhV?oc=5",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
-        "source": "Business Post Nigeria"
+        "title": "EXPLAINER: What to know about IPO as Dangote refinery prepares to list on NGX - TheCable",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWhCaHJWNUtOeVVFeF9KeHVLbEV4SzRreGVvSzMzVzJ2bnBvczlJc1B1OGMtcVNpdGdlcHoxcmFpcHhVV2lHSmlQZlNESlNlTDZHajJCSkdLbExGa0xuRzdUZ0xfbHJuNU5GVVI4NzlvcjlaaGlMR2Q0RFF3UEZNUFM2Vm9ZNFZVa1hPWGxQUEdORWo1Z0NRbW5qejZEUndLem9R?oc=5",
+        "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+        "source": "TheCable"
       },
       {
-        "title": "Nigerian stocks lose N7trn in sell-off ahead of Dangote Refinery listing - Tribune Online",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xSF93S2hCNGdjSE5DWGItOVQtSjRNZTVUS21WNldydm5ibXpYVkF1UjdjMS1GTl9hZ2hjYjZyUDRvMExIMnlIQzZ0XzJyNTA?oc=5",
-        "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-        "source": "Tribune Online"
-      },
-      {
-        "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut - Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYno5cld2VVB6NXl4RHhIbVJ0NzJNVVB1SzZJVFpsbTFEZXFJQ3ptV25lb3NJamYtSHMxeWNIa1lPdkR1Q0lXblBBVnlNRkxJUHg4c2cweThaLVhPa2ZELXRRM0NaSkt3MlQyZnM1bWI4b0E0OVZGNVRWS1dfb3JRUlp0OU5nejM3RUtxS3V6OW03VHNjanRtX3lRM1R5RkNjRUxNcTgzQVVwSWc0TC13UklFQVRWYnBSTWVqVGMxS1hWUQ?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "source": "Nairametrics"
+        "title": "Dangote Refinery Shares Set To Begin Trading On NGX December 1 2026 - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5iNDJ6cXNhUHdrWlRBalU1cG00X0xEWG0xa0hGV002NlNsMmFxZ0JnYzF3S2JIOTVMMWJXV3BEYi1CX3kwTEswVXdqbVhVNk11ZFNSQmJLeEdxSDljNF85V3libDVoeWtINUQ1UWRuMnhsQ3N4SzdZem4wejFVMGtWZmNBSFVRUl9ZbXNTZHJpOHpxU1A4b1hxb2FZSWVL?oc=5",
+        "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "source": "Dabafinance"
       }
     ],
     "fx_liquidity": [
