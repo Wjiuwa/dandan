@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T04:01:25.377167+00:00",
+  "last_updated": "2026-12-30T13:20:40.629694+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1393.185855,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-11T03:39:13.456687+00:00",
-        "rate": 1350.423654
-      },
       {
         "t": "2026-11-11T13:08:30.076159+00:00",
         "rate": 1350.423654
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-30T04:01:25.377167+00:00",
         "rate": 1393.185855
+      },
+      {
+        "t": "2026-12-30T13:20:40.629694+00:00",
+        "rate": 1393.185855
       }
     ]
   },
@@ -528,22 +528,22 @@
     ],
     "freight_margins": [
       {
+        "title": "Jet Fuel Nearly Double in 2026 and IATA Sees No Quick Return to Normal - The Astana Times",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXhYU3JjdENSalFuZUFjZ1l5Yi1TQzQxa3I1b09WMjZMNUpzV3FiZ3dMZXV1LU81am03Z1pDWE1hSEFlWW04OGtrTVE5TlpQVjdYRlRPZzdtcVd1ZnRIMDA4Y1czUlExTUE5UGRIV1hRVUxXR1VNc1lQTzNvSXVoaVZvcjVTUUIzbF9sbUNtbTZPZlVxX2pjSkEwNVF0am9qdXlyc29B?oc=5",
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": "The Astana Times"
+      },
+      {
         "title": "Dangote Refinery and the wrong question investors are asking - Business News Nigeria",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObU0wUVF2ZkxqaERZNDZzWlFHVmRlOFRMQ1ZjZC1XTUd5LXJkZEJiVnVfOVA3NjdXU1ZobTlwYl9IX2dTeUlGdEpTdHVjQnFqQXlJRXFzekpNeV9lRlNIbm84Nk1DTlZTOTVkckp0ZEVua1A0MkRZekFqOFN6eHZIM1BOSVJiM1BiS3VQWnByb1ZFNV9zdlN5OVMwYXlEOFdHVlE?oc=5",
         "published": "Wed, 23 Sep 2026 07:00:00 GMT",
         "source": "Business News Nigeria"
       },
       {
-        "title": "How to Calculate Dangote Oil Refinery\u2019s Valuation - Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmVqQlhBWkVMTEhKeGRrRWM5UkhDU1JWRndXNlc0RXBheWp5VENNUEtHRGZxczJxU2E3ZmRrelRKNWpGaklKQ0xjMl9YNFZ2OWpESjZRcmw1bTkyczlrVnRWX2tzUFkwektnamdsTHcwMTZ1TE1FbW9lV29jUzNnb3BmOVhLUmxQdm9VdA?oc=5",
-        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "title": "Oil Prices and the Dangote IPO: Why Theyre Linked - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2UyRkhvUmR3RlFLRmxlbzBDNkI4Yzh1cGJUYmJGcWM5djUxTTJtMEFDZWNlNENYdUNHSDR4bzF4aUpCbUV5MXhWUXEwRF9BUHJKR3FtRDg4WUo2UmpxS05KWEN3ck9LOGlGTWNtOWIxRDJGQnRueWpnZUdhN0hTQkhfRGN6SFoyZ2p6aw?oc=5",
+        "published": "Sat, 22 Aug 2026 07:00:00 GMT",
         "source": "Dabafinance"
-      },
-      {
-        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
-        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Investors King"
       },
       {
         "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
@@ -552,10 +552,10 @@
         "source": "Stillwater Associates"
       },
       {
-        "title": "Jet fuel prices could spike again in 2027 as inventories shrink, IATA Energy Forum panelists warn - Avi-Go",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55Y21FU3ZnU2JMSUMyTXpUeWNpcTdxVjNkem1XbFVSWUNKX1d0c0t6dFNYLXFWSFczaTk1OWdfanFWck9sZTNZaW1MRUd3QU5QdUtWZGN6eVprcjF2c2tiazA2bjJIQUdlVmlYZlJ5SXVZMG8?oc=5",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
-        "source": "Avi-Go"
+        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
+        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
+        "source": "Investors King"
       }
     ],
     "block_trades": [
@@ -604,12 +604,6 @@
         "source": "PM News Nigeria"
       },
       {
-        "title": "Forex Inflow Jumps 36.5% to $33.76bn in Five Months - Economic Confidential",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UTZtTEczVS1iNG5RQkVpX0hsWmFoRkVwV3dfSEhMb1VaWm1zQ1JoOTZRNTMzaU10QXZWeW1UV25SX3F6VU03RTE4X1RjckJmMzlDMEJOb2VmUnJjQkUzZHFn?oc=5",
-        "published": "Wed, 30 Sep 2026 07:00:00 GMT",
-        "source": "Economic Confidential"
-      },
-      {
         "title": "Amid Reforms, Nigeria\u2019s Forex Market Records $1.83bn Turnover in One Week - Arise News",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmRpMHFpNXlJRW9lakxLTkN3b2xILWlqYnRPODhtSjJGWWExYjRSSmE5TkltYjFHR3B5bGdHWHBjTVZtM05rUndHRC16UGQzMExZQjN1ajRNblpZd3VOSzVib1JXMVJKb3c0UXp0YkFMa29IS3FMWnFUUjJkRjVHNTNISmI1UmI1WkNEMEZPdS1LZ1VYTmhZ?oc=5",
         "published": "Sat, 10 Feb 2024 08:00:00 GMT",
@@ -620,6 +614,12 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLV9acHdTNEYtS1A1aV9qeDlVRnBIUGYzNXlMeE5qSS00Q0hDVXVjYnQyV184ZjN1WWl4bmZlaUtxTy1scnJRdG83QkIyOUdBa2l0ci1JZ2l0YVlYNHZBVllFZWhqeVJrdi0yWl9JNTVzdkxCcDIwZnljMFRvVXJxbFJDOUQ0LVdzQmJ6aTY2bHVFcHdlUGQ4eExiZ1o3OG5rTV96WmVrM3BZbmFnbXJCR2lWSGRscnYyazVmYW1PcXpyd0VKQ0g0?oc=5",
         "published": "Wed, 24 Dec 2025 08:00:00 GMT",
         "source": "Legit.ng"
+      },
+      {
+        "title": "5 reasons Naira is depreciating - Vanguard News",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nalEwc3lHbUtpZFkyV0tBdGRrNjZ1dDJqZ3dFbVBCWnNiTWkzam41Z1EzbS01WW00eEkzZ0J3X2RNb1hZR3htREhueFJEb2FhSEhNdVRVUzFHWlE1MkpkVy0yYVlnOG5EdjBKN3ZZWdIBdEFVX3lxTE5rUkR0UnFqcC11NHVTNWFyZFlta1JpZFJPd0s0dERoV1lRUWsyZXZBWEoxc2FZSDFfaVp4bUZpaGRrYkdWSXVNbkNTaXdNUUhlSWdvc0gzQjI1ZmhDSFF0bl96UkdIMnBEUmFNT0kzc0tTLXhs?oc=5",
+        "published": "Fri, 11 Aug 2023 07:00:00 GMT",
+        "source": "Vanguard News"
       }
     ]
   }
