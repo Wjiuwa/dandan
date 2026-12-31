@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T04:12:55.513165+00:00",
+  "last_updated": "2026-12-31T13:38:08.756157+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1387.9896,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-12T04:46:58.158082+00:00",
-        "rate": 1349.822603
-      },
       {
         "t": "2026-11-12T14:11:17.756823+00:00",
         "rate": 1349.822603
@@ -490,6 +486,10 @@
       {
         "t": "2026-12-31T04:12:55.513165+00:00",
         "rate": 1387.9896
+      },
+      {
+        "t": "2026-12-31T13:38:08.756157+00:00",
+        "rate": 1387.9896
       }
     ]
   },
@@ -534,12 +534,6 @@
         "source": "The Astana Times"
       },
       {
-        "title": "Dangote Refinery and the wrong question investors are asking - Business News Nigeria",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObU0wUVF2ZkxqaERZNDZzWlFHVmRlOFRMQ1ZjZC1XTUd5LXJkZEJiVnVfOVA3NjdXU1ZobTlwYl9IX2dTeUlGdEpTdHVjQnFqQXlJRXFzekpNeV9lRlNIbm84Nk1DTlZTOTVkckp0ZEVua1A0MkRZekFqOFN6eHZIM1BOSVJiM1BiS3VQWnByb1ZFNV9zdlN5OVMwYXlEOFdHVlE?oc=5",
-        "published": "Wed, 23 Sep 2026 07:00:00 GMT",
-        "source": "Business News Nigeria"
-      },
-      {
         "title": "Oil Prices and the Dangote IPO: Why Theyre Linked - Dabafinance",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2UyRkhvUmR3RlFLRmxlbzBDNkI4Yzh1cGJUYmJGcWM5djUxTTJtMEFDZWNlNENYdUNHSDR4bzF4aUpCbUV5MXhWUXEwRF9BUHJKR3FtRDg4WUo2UmpxS05KWEN3ck9LOGlGTWNtOWIxRDJGQnRueWpnZUdhN0hTQkhfRGN6SFoyZ2p6aw?oc=5",
         "published": "Sat, 22 Aug 2026 07:00:00 GMT",
@@ -552,10 +546,16 @@
         "source": "Stillwater Associates"
       },
       {
-        "title": "Dangote Says Global Fuel Shortage Could Outlast Iran War - Investors King",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5tVXZIcnpWbGI5U2ZmMTJYMlVXZ3BxM19CZ2ZUV0lodnFpUTJkUVRmM1dNOXluMjk4Ty1IYTJNeHJMdmxjeGVvVVVmWTd6bXNyMHVFSWdQZE5fcVQ5YmZQeTJaNGdfRmZzRG1JcXlVdTBmZDhFNEs3SWVDeGlkRG1XSE9GOWhTMlRjQWdYVEdNanVGWmstTkF30gGfAUFVX3lxTE5XNVllak02dVZBbWhoVVdMdFlha01Ca2dFMnFpZWt3X2ExQ2ZCRWJoMnFvdjhmdDE4Q01iQTZTVFJDWTZyZXJuUnNrbVpJX1RsaWpHLTMyczZ5NjBvcC1HaTFEeHkwU3UwcVlwSmptWW9mMi0xRGJFQWtJcTIyeGY0dFJGbFVJTy1PX19aQUktRGxrNEpialRRMjJ1b2toTQ?oc=5",
-        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
-        "source": "Investors King"
+        "title": "FG warned against importation of refined petroleum products - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Y2V5TF9pQmFULWVpc3dEYVF0Qk51TFpSdl80TjQyLUtURHJ2blFoZER2LWlMY2RFeEZBSGwwSVN1TlAxaGc5aTUweWtudkE?oc=5",
+        "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "source": "Tribune Online"
+      },
+      {
+        "title": "Refined Fuels, Not Crude, Are Driving the Oil Market Crunch - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjYxeGN1WjJ2ZGo5QzkyQUhrdUU5WFh4aURmZDhjVWd1RmtrTVV6ck5NaHFSOGgtUEdmczV1RUkwaXBuQUNvUmZqQ0dqR3cwU3pIZ3JBVWNxbzFTdmZLR2tSM2NDdmN1RGRDaFNRVHlFLVZ5TUhJemxNa1dpRmFaemo2a0xnVHRwT2JZcVM1WDhVSzkyN0tMOWtRUF9GOTZxUzRNQnBFNVfSAa4BQVVfeXFMTTlCejh2MEtCTF9oVHNUZnpvOTdhb1ZZN24yRlBkVUJkR1RXMHpoajV0OENqRmY4YUoxTUlQZTZ3WFJ5QzZpWVVzTjNPeDhFYW1KVkw1LVUzSHdTdzdzakg5dVVPUndQZWhpd1FhcmpjYll0T19YNzMzQ1JYd3lKY1ZsLVMxWGxrQnltYWxpR05pSUU5QjBNOFZBOTgxNDA0VEt0bXpfUDBzbjhCTEFB?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "source": "Crude Oil Prices Today | OilPrice.com"
       }
     ],
     "block_trades": [
