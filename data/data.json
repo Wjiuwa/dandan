@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:31:25.514041+00:00",
+  "last_updated": "2027-01-01T14:07:18.767073+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -11,10 +11,6 @@
     "usd_ngn": 1388.940184,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-13T03:58:10.148635+00:00",
-        "rate": 1350.459083
-      },
       {
         "t": "2026-11-13T13:35:24.712214+00:00",
         "rate": 1350.459083
@@ -490,6 +486,10 @@
       {
         "t": "2027-01-01T04:31:25.514041+00:00",
         "rate": 1388.940184
+      },
+      {
+        "t": "2027-01-01T14:07:18.767073+00:00",
+        "rate": 1388.940184
       }
     ]
   },
@@ -526,7 +526,38 @@
         "source": "Vanguard News"
       }
     ],
-    "freight_margins": [],
+    "freight_margins": [
+      {
+        "title": "Jet Fuel Nearly Double in 2026 and IATA Sees No Quick Return to Normal - The Astana Times",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXhYU3JjdENSalFuZUFjZ1l5Yi1TQzQxa3I1b09WMjZMNUpzV3FiZ3dMZXV1LU81am03Z1pDWE1hSEFlWW04OGtrTVE5TlpQVjdYRlRPZzdtcVd1ZnRIMDA4Y1czUlExTUE5UGRIV1hRVUxXR1VNc1lQTzNvSXVoaVZvcjVTUUIzbF9sbUNtbTZPZlVxX2pjSkEwNVF0am9qdXlyc29B?oc=5",
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "source": "The Astana Times"
+      },
+      {
+        "title": "Low Tanks, High Margins: Why Product Cracks Are at Records, and How Long They Are Likely to Last - Stillwater Associates",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZm5naGU4Y3RrQW9SYTJUYURJVHlQRGFWa08tMl9sZ1podi0xWTdqWEI4dk53UkZ4UUJvcUJyMHpJYVRCOUNiVXZNVUdjN1I1anlGYjdVSjZmemRDX2g4MjhUNHF2eU55Z2ZYeUd0eDU2RGw1azRwaWxka1ZPcEhWWXo5c0pyRXJINTk1U1NocFRQRWxxaEIxWUtINTI3NjlQRlhoSFpTaEhHdXl0cThFR3M1bDRMYkRIWjdfY1F5WXJheHBmUmc?oc=5",
+        "published": "Wed, 09 Sep 2026 07:00:00 GMT",
+        "source": "Stillwater Associates"
+      },
+      {
+        "title": "Oil Prices and the Dangote IPO: Why Theyre Linked - Dabafinance",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2UyRkhvUmR3RlFLRmxlbzBDNkI4Yzh1cGJUYmJGcWM5djUxTTJtMEFDZWNlNENYdUNHSDR4bzF4aUpCbUV5MXhWUXEwRF9BUHJKR3FtRDg4WUo2UmpxS05KWEN3ck9LOGlGTWNtOWIxRDJGQnRueWpnZUdhN0hTQkhfRGN6SFoyZ2p6aw?oc=5",
+        "published": "Sat, 22 Aug 2026 07:00:00 GMT",
+        "source": "Dabafinance"
+      },
+      {
+        "title": "FG warned against importation of refined petroleum products - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Y2V5TF9pQmFULWVpc3dEYVF0Qk51TFpSdl80TjQyLUtURHJ2blFoZER2LWlMY2RFeEZBSGwwSVN1TlAxaGc5aTUweWtudkE?oc=5",
+        "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "source": "Tribune Online"
+      },
+      {
+        "title": "Refined Fuels, Not Crude, Are Driving the Oil Market Crunch - Crude Oil Prices Today | OilPrice.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjYxeGN1WjJ2ZGo5QzkyQUhrdUU5WFh4aURmZDhjVWd1RmtrTVV6ck5NaHFSOGgtUEdmczV1RUkwaXBuQUNvUmZqQ0dqR3cwU3pIZ3JBVWNxbzFTdmZLR2tSM2NDdmN1RGRDaFNRVHlFLVZ5TUhJemxNa1dpRmFaemo2a0xnVHRwT2JZcVM1WDhVSzkyN0tMOWtRUF9GOTZxUzRNQnBFNVfSAa4BQVVfeXFMTTlCejh2MEtCTF9oVHNUZnpvOTdhb1ZZN24yRlBkVUJkR1RXMHpoajV0OENqRmY4YUoxTUlQZTZ3WFJ5QzZpWVVzTjNPeDhFYW1KVkw1LVUzSHdTdzdzakg5dVVPUndQZWhpd1FhcmpjYll0T19YNzMzQ1JYd3lKY1ZsLVMxWGxrQnltYWxpR05pSUU5QjBNOFZBOTgxNDA0VEt0bXpfUDBzbjhCTEFB?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "source": "Crude Oil Prices Today | OilPrice.com"
+      }
+    ],
     "block_trades": [
       {
         "title": "Dangote Refinery Eyes Early December NGX Listing After SEC Clearance | - Business Post Nigeria",
@@ -541,9 +572,9 @@
         "source": "Businessfront"
       },
       {
-        "title": "Nigerians Can Now Sell Their Dangote Refinery Shares and Withdraw Money to Their Bank Accounts - MSME Africa",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxoSDQwUV9KcHJ6aDFfYWszT2ltSXdVSHNzSy16OHBMbGgtX09EZmh4eXc5bUttd2JmQ3dNNzNYaUJTcm9VekNxeDFqTTM1U05qVTAyZERTRWtTU1RnQU1wY09qcF9Ca2ZacHBhemZlenl0VHB5UjNmNGRfSWg3UHZLT3czMmx0cWVuR3pkakdEcW14anF1RGlud05ZdGIxdG5fUkhvcUNGWVlsNWZEWlBSTlJYeEw5WW9YNVZlUGl4Zw?oc=5",
-        "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "title": "Dangote Refinery Shares Hit NGX December 1: How to Check Your IPO - MSME Africa",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd2xzQXlaeFNidEs0a3BsYWtTeThwdS1zdUxDZzVzSmYxV0VZeHhUSjRCNmJtNHZKS3RoRWpGR2NSS1gtdExSNUdLUm9vQzNjQUU2eWhLN1lIU1JzZUpaSklfbnRYa3NJbWRqaEZsUEhqTzFoaHNCS2xGOWl6N3pyeW5wQUFyUXhjR05JX0tPLUs1Ujg?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
         "source": "MSME Africa"
       },
       {
@@ -561,6 +592,12 @@
     ],
     "fx_liquidity": [
       {
+        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
+        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+        "source": "MarketForces Africa"
+      },
+      {
         "title": "Forex Alert: CBN buys $190M to slow Naira\u2019s rapid rise - PM News Nigeria",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUnR1aWZjRmNUSVRqendQX2pDOUJYdm1KbXZoMWUtWVlsX1hzSVJQRnY4ckx0eF9CQXNUcVNMbjRZWmkzS0poLWtMZ012eEkwaC1mdENEMzFDNjhPdWhTRHM5TVViaDREendCVkgzWWZOWnFHZ3FjblBTLWVDaUhRbjhGbmRXanFsMXJTVW1BV3ZwYk0?oc=5",
         "published": "Tue, 24 Feb 2026 08:00:00 GMT",
@@ -573,22 +610,16 @@
         "source": "Arise News"
       },
       {
-        "title": "Naira Drops Against Dollar, Euro, Pound As FX Outflow Rises - MarketForces Africa",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1pqcXY3ck9LbWpNQU8xQ19MQWxJNDdHdnphVTRuRVB2NS12WXVzVGd0UXFxNFVwbHdUMlp3bVd1eTh6Wmt6NnY1enZwMEdYR1V3SDd0S3h4bkw3cUQ3aml4VTdNdDNlT1pIYnhwbENkUUZOelllUkFkcVJkaG1KY3pJck85OWg2NDZzTg?oc=5",
-        "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-        "source": "MarketForces Africa"
+        "title": "Big boost for naira as dollar inflows jump to new level in 2025 - Legit.ng",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLV9acHdTNEYtS1A1aV9qeDlVRnBIUGYzNXlMeE5qSS00Q0hDVXVjYnQyV184ZjN1WWl4bmZlaUtxTy1scnJRdG83QkIyOUdBa2l0ci1JZ2l0YVlYNHZBVllFZWhqeVJrdi0yWl9JNTVzdkxCcDIwZnljMFRvVXJxbFJDOUQ0LVdzQmJ6aTY2bHVFcHdlUGQ4eExiZ1o3OG5rTV96WmVrM3BZbmFnbXJCR2lWSGRscnYyazVmYW1PcXpyd0VKQ0g0?oc=5",
+        "published": "Wed, 24 Dec 2025 08:00:00 GMT",
+        "source": "Legit.ng"
       },
       {
         "title": "5 reasons Naira is depreciating - Vanguard News",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nalEwc3lHbUtpZFkyV0tBdGRrNjZ1dDJqZ3dFbVBCWnNiTWkzam41Z1EzbS01WW00eEkzZ0J3X2RNb1hZR3htREhueFJEb2FhSEhNdVRVUzFHWlE1MkpkVy0yYVlnOG5EdjBKN3ZZWdIBdEFVX3lxTE5rUkR0UnFqcC11NHVTNWFyZFlta1JpZFJPd0s0dERoV1lRUWsyZXZBWEoxc2FZSDFfaVp4bUZpaGRrYkdWSXVNbkNTaXdNUUhlSWdvc0gzQjI1ZmhDSFF0bl96UkdIMnBEUmFNT0kzc0tTLXhs?oc=5",
         "published": "Fri, 11 Aug 2023 07:00:00 GMT",
         "source": "Vanguard News"
-      },
-      {
-        "title": "Big boost for naira as dollar inflows jump to new level in 2025 - Legit.ng",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLV9acHdTNEYtS1A1aV9qeDlVRnBIUGYzNXlMeE5qSS00Q0hDVXVjYnQyV184ZjN1WWl4bmZlaUtxTy1scnJRdG83QkIyOUdBa2l0ci1JZ2l0YVlYNHZBVllFZWhqeVJrdi0yWl9JNTVzdkxCcDIwZnljMFRvVXJxbFJDOUQ0LVdzQmJ6aTY2bHVFcHdlUGQ4eExiZ1o3OG5rTV96WmVrM3BZbmFnbXJCR2lWSGRscnYyazVmYW1PcXpyd0VKQ0g0?oc=5",
-        "published": "Wed, 24 Dec 2025 08:00:00 GMT",
-        "source": "Legit.ng"
       }
     ]
   }
