@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T22:58:53.862076+00:00",
+  "last_updated": "2027-01-02T03:57:58.286515+00:00",
   "ipo": {
     "offer_price_ngn": 525,
     "subscription_open": "2026-09-14",
@@ -8,13 +8,9 @@
     "valuation_usd_billion": 49
   },
   "fx": {
-    "usd_ngn": 1388.940184,
+    "usd_ngn": 1388.621653,
     "source": "open.er-api.com",
     "history": [
-      {
-        "t": "2026-11-13T22:59:04.708114+00:00",
-        "rate": 1350.459083
-      },
       {
         "t": "2026-11-14T03:56:23.378621+00:00",
         "rate": 1352.362126
@@ -490,6 +486,10 @@
       {
         "t": "2027-01-01T22:58:53.862076+00:00",
         "rate": 1388.940184
+      },
+      {
+        "t": "2027-01-02T03:57:58.286515+00:00",
+        "rate": 1388.621653
       }
     ]
   },
@@ -546,16 +546,16 @@
         "source": "Dabafinance"
       },
       {
+        "title": "FG warned against importation of refined petroleum products - Tribune Online",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Y2V5TF9pQmFULWVpc3dEYVF0Qk51TFpSdl80TjQyLUtURHJ2blFoZER2LWlMY2RFeEZBSGwwSVN1TlAxaGc5aTUweWtudkE?oc=5",
+        "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+        "source": "Tribune Online"
+      },
+      {
         "title": "Refined Fuels, Not Crude, Are Driving the Oil Market Crunch - Crude Oil Prices Today | OilPrice.com",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjYxeGN1WjJ2ZGo5QzkyQUhrdUU5WFh4aURmZDhjVWd1RmtrTVV6ck5NaHFSOGgtUEdmczV1RUkwaXBuQUNvUmZqQ0dqR3cwU3pIZ3JBVWNxbzFTdmZLR2tSM2NDdmN1RGRDaFNRVHlFLVZ5TUhJemxNa1dpRmFaemo2a0xnVHRwT2JZcVM1WDhVSzkyN0tMOWtRUF9GOTZxUzRNQnBFNVfSAa4BQVVfeXFMTTlCejh2MEtCTF9oVHNUZnpvOTdhb1ZZN24yRlBkVUJkR1RXMHpoajV0OENqRmY4YUoxTUlQZTZ3WFJ5QzZpWVVzTjNPeDhFYW1KVkw1LVUzSHdTdzdzakg5dVVPUndQZWhpd1FhcmpjYll0T19YNzMzQ1JYd3lKY1ZsLVMxWGxrQnltYWxpR05pSUU5QjBNOFZBOTgxNDA0VEt0bXpfUDBzbjhCTEFB?oc=5",
         "published": "Tue, 28 Jul 2026 07:00:00 GMT",
         "source": "Crude Oil Prices Today | OilPrice.com"
-      },
-      {
-        "title": "How to Calculate Dangote Oil Refinery\u2019s Valuation - Dabafinance",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmVqQlhBWkVMTEhKeGRrRWM5UkhDU1JWRndXNlc0RXBheWp5VENNUEtHRGZxczJxU2E3ZmRrelRKNWpGaklKQ0xjMl9YNFZ2OWpESjZRcmw1bTkyczlrVnRWX2tzUFkwektnamdsTHcwMTZ1TE1FbW9lV29jUzNnb3BmOVhLUmxQdm9VdA?oc=5",
-        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-        "source": "Dabafinance"
       }
     ],
     "block_trades": [
@@ -584,10 +584,10 @@
         "source": "Tribune Online"
       },
       {
-        "title": "Nigerian stocks lost N7 Trillion as investors liquidate ahead of Dangote Refinery debut - Nairametrics",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYno5cld2VVB6NXl4RHhIbVJ0NzJNVVB1SzZJVFpsbTFEZXFJQ3ptV25lb3NJamYtSHMxeWNIa1lPdkR1Q0lXblBBVnlNRkxJUHg4c2cweThaLVhPa2ZELXRRM0NaSkt3MlQyZnM1bWI4b0E0OVZGNVRWS1dfb3JRUlp0OU5nejM3RUtxS3V6OW03VHNjanRtX3lRM1R5RkNjRUxNcTgzQVVwSWc0TC13UklFQVRWYnBSTWVqVGMxS1hWUQ?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "source": "Nairametrics"
+        "title": "EXPLAINER: What to know about IPO as Dangote refinery prepares to list on NGX - TheCable",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWhCaHJWNUtOeVVFeF9KeHVLbEV4SzRreGVvSzMzVzJ2bnBvczlJc1B1OGMtcVNpdGdlcHoxcmFpcHhVV2lHSmlQZlNESlNlTDZHajJCSkdLbExGa0xuRzdUZ0xfbHJuNU5GVVI4NzlvcjlaaGlMR2Q0RFF3UEZNUFM2Vm9ZNFZVa1hPWGxQUEdORWo1Z0NRbW5qejZEUndLem9R?oc=5",
+        "published": "Mon, 07 Sep 2026 07:00:00 GMT",
+        "source": "TheCable"
       }
     ],
     "fx_liquidity": [
